@@ -52,37 +52,37 @@ Ebenso gibt es keine Richtlinien für die Erstellung von Graphiken oder für die
 
 Die gezeigte Abbildung stellen die drei doppelt linierten Bereiche jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung und das GUI Modul. Zudem hat die Simulation noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.
 
-Es werden vier Module verwendet: 
-**1) GUI **
-     * Stellt einen eigenen Prozess dar 
-     * Anwendung wird grafisch dargestellt
-     * Pollt die Aktualisierung der darzustellenden Teile von der Simulation
+Es werden vier Module verwendet:  
+**1) GUI**    
+* Stellt einen eigenen Prozess dar  
+* Anwendung wird grafisch dargestellt  
+* Pollt die Aktualisierung der darzustellenden Teile von der Simulation
  
-**2) Verkehrsregelung**
-     * Stellt einen eigenen Prozess dar. 
-     * Es gibt eine Instanz der Verkehrsregelung für die Anwendung, die zentral alle (auf den Kreuzungen verteilten) Lichtanlagen und Verkehrszeichen steuert.
-     * Die Verkehrszeichen sind parametrisierbar.
-     * Regelt die Lichtsteueranlage, so dass alle Ampeln synchron laufen.
-     * Übernimmt zudem die Verteilung der passiven/statischen Verkehrszeichen auf die Kreuzungen.
+**2) Verkehrsregelung**  
+* Stellt einen eigenen Prozess dar  
+* Es gibt eine Instanz der Verkehrsregelung für die Anwendung, die zentral alle (auf den Kreuzungen verteilten) Lichtanlagen und Verkehrszeichen steuert  
+* Die Verkehrszeichen sind parametrisierbar  
+* Regelt die Lichtsteueranlage, so dass alle Ampeln synchron laufen  
+* Übernimmt zudem die Verteilung der passiven/statischen Verkehrszeichen auf die Kreuzungen.
 
-Folgende Module laufen in einen Prozess: 
-3) Fahrzeug 
-     * Fahrzeuge sind parametrisierbar.  
+Folgende Module laufen in einen Prozess:  
+**3) Fahrzeug ** 
+* Fahrzeuge sind parametrisierbar.  
 	    - Fahrzeugverhalten: variabel, zufällig, individuell  
-	    - Fahrzeuganzahl 
-     * Verschiedene Typen: 
+	    - Fahrzeuganzahl  
+* Verschiedene Typen: 
 	    - PKW 
-	    - LKW 
-     * Gibt Verhalten vor. (Agent)
-     * Pollt Umgebung, andere Fahrzeuge und Verkehrsregelungen/Ampel von der Simulation.
- 
-4) Simulation 
-     * Sorgt für zusammenhängendes Straßennetz 
-     * Gibt den Simulationstakt vor.
-     * Nimmt die verschiedenen Typen (Kreuzungen/Fahrzeuge) auf. 
-     * Regelt die Anzahl der zufahrenden Fahrzeuge.
-     * Verwaltet die Konfigurationsdaten.
-     * Stellt die Schnittstellen zu den drei anderen Modulen.
+	    - LKW  
+* Gibt Verhalten vor (Agent)  
+* Pollt Umgebung, andere Fahrzeuge und Verkehrsregelungen/Ampel von der Simulation  
+  
+**4) Simulation **
+* Sorgt für zusammenhängendes Straßennetz 
+* Gibt den Simulationstakt vor
+* Nimmt die verschiedenen Typen (Kreuzungen/Fahrzeuge) auf
+* Regelt die Anzahl der zufahrenden Fahrzeuge
+* Verwaltet die Konfigurationsdaten
+* Stellt die Schnittstellen zu den drei anderen Modulen
 
 
 ## 5.2 Ebene 1  

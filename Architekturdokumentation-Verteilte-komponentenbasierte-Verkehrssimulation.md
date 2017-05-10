@@ -1,8 +1,13 @@
 # **1. Einführung und Ziele**  
+Diese Dokumentation beschreibt die Softwarearchitektur einer verteilten komponentenbasierten Verkehrssimulation. Die beschriebene Architektur wurde von den Erstellern dieses Dokumentes entworfen und berücksichtigt alle notwendigen Anforderungen für diese Simulation.
+ 
+## **1.1 Aufgabenstellung**  
+Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren einer Verkeherssimulation. 
+
   
-## 1.1 Aufgabenstellung  
+## **1.2 Qualitätsziele**  
+
   
-## 1.2 Qualitätsziele  
   
 ## 1.3 Stakeholder
 

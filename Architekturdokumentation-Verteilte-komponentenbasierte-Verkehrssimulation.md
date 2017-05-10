@@ -27,10 +27,13 @@ Folgende Randbedingungen sind zusätzlich zu den Punkte aus den Kapiteln 1.1 und
 
 ## 2.1 Technische Randbedingungen  
   
-
+![Randbedingungen](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sh.PNG)
 
 ## 2.2 Organisatorische Randbedingungen  
-  
+Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie).  
+Ebenso gibt es keine Richtlinien für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
+
+
 ## 2.3 Konventionen  
   
 # 3. Kontextabgrenzung  
@@ -45,6 +48,10 @@ Folgende Randbedingungen sind zusätzlich zu den Punkte aus den Kapiteln 1.1 und
   
 ## 5.1 Whitebox Gesamtsystem  
   
+
+
+In der gezeigten Abbildung stellen die drei doppelt linierten Bereiche jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle unter Punkt 2.1 Modulbeschreibung beschriebenen Funktionalitäten bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung und das GUI Modul. Zudem hat die Simulation noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.
+
 ## 5.2 Ebene 1  
   
 ## 5.3 Ebene 2  

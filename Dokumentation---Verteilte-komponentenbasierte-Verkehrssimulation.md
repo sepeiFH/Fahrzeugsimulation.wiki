@@ -7,6 +7,4 @@ SS 2017
   
   
   
-  
-  
 _Teammitglieder:_

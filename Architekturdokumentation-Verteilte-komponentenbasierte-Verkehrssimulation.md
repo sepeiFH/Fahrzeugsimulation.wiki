@@ -66,7 +66,7 @@ Es werden vier Module verwendet:
 * Übernimmt zudem die Verteilung der passiven/statischen Verkehrszeichen auf die Kreuzungen.
 
 Folgende Module laufen in einen Prozess:  
-**3) Fahrzeug ** 
+**3) Fahrzeug** 
 * Fahrzeuge sind parametrisierbar.  
 	    - Fahrzeugverhalten: variabel, zufällig, individuell  
 	    - Fahrzeuganzahl  
@@ -76,7 +76,7 @@ Folgende Module laufen in einen Prozess:
 * Gibt Verhalten vor (Agent)  
 * Pollt Umgebung, andere Fahrzeuge und Verkehrsregelungen/Ampel von der Simulation  
   
-**4) Simulation **
+**4) Simulation**
 * Sorgt für zusammenhängendes Straßennetz 
 * Gibt den Simulationstakt vor
 * Nimmt die verschiedenen Typen (Kreuzungen/Fahrzeuge) auf

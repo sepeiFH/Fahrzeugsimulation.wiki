@@ -23,10 +23,12 @@ Hier gehört eine Tabelle mit drei bis fünf wichtigsten Qualitätszielen.
  siehe 1.2
 
 # 2 Randbedingungen
-Folgende Randbedingungen sind unbedingt einzuhalten.
+Folgende Randbedingungen sind zusätzlich zu den Punkte aus den Kapiteln 1.1 und 1.2 unbedingt einzuhalten.
 
 ## 2.1 Technische Randbedingungen  
   
+
+
 ## 2.2 Organisatorische Randbedingungen  
   
 ## 2.3 Konventionen  

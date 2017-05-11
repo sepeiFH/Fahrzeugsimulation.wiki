@@ -17,6 +17,7 @@ Folgende Punkte soll die Simulation unterstützen:
 
 Hier gehört eine Tabelle mit drei bis fünf wichtigsten Qualitätszielen.
  Wie kann man hier eine Tabelle einfügen (außer Screenshot aus einem Wordfile z.B.)
+Siehe: http://lmgtfy.com/?q=github+wiki+table erster Eintrag unter dem Eintrag Table.
   
 ## 1.3 Stakeholder
 

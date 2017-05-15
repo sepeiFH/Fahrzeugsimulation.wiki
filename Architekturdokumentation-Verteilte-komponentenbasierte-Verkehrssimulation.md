@@ -2,7 +2,7 @@
 Diese Dokumentation beschreibt die Softwarearchitektur einer verteilten komponentenbasierten Verkehrssimulation. Die beschriebene Architektur wurde von den Erstellern dieses Dokumentes entworfen und berücksichtigt alle notwendigen Anforderungen für diese Simulation.
  
 ## **1.1 Aufgabenstellung**  
-Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren einer Verkeherssimulation, die diverse Anforderungen erfüllen soll, die im Dokument ,,Dokumentation Softwaredesign" in Kapitel 2 zu finden sind.
+Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren einer Verkeherssimulation, die diverse Anforderungen erfüllen soll, die im Dokument ,,Dokumentation Softwaredesign" in Kapitel 2 zu finden sind. Dabei sind Entwicklungsdokumente, wie die Dokumentation der Softwarearchitektur (dieses Dokument), des Softwaredesigns und der Implementierung zu erstellen.
 
 ## **1.2 Qualitätsziele**  
 
@@ -10,7 +10,9 @@ Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren ein
 ## 1.3 Stakeholder
 
 # 2 Randbedingungen
-Folgende Randbedingungen sind zusätzlich zu den Punkte aus den Kapiteln 1.1 und 1.2 einzuhalten.
+Folgende Randbedingungen sind zusätzlich zu den Punkten aus den Kapiteln 2 (siehe Softwaredesigndoku) einzuhalten:  
+* Eingebundene Softwaremodule- bzw. komponenten  
+* Verwendete Frameworks (GUI)
 
 ## 2.1 Technische Randbedingungen  
   
@@ -33,7 +35,14 @@ Die folgenden Unterkapitel beschreiben den Aufbau dieser Simulation. Die Softwar
 Die Applikation verwendet ein Protokoll, damit eine Kommunikation mit anderen Simulationen (siehe Doku Sofwaredesign Kapitel 2) möglich ist. 
 
 # 4. Lösungsstrategie  
-  
+Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  
+* Das Projekt soll aus mehreren Komponenten bestehen, die u.A. eine unabhängige Entwicklung im Team ermöglichen soll  
+* Die Architektur muss einen hohen Grad an Abstraktion besitzen, damit in weitere Folge Änderungen/Erweiterungen ohne hohen Aufwand realisiert werden können. Dabei wurde die Architektur wie Kapitel 5.1 weiter unten in eigene Prozesse/Komponenten zerlegt, die miteinander über Schnittstellen kommunizieren.
+* Für die Simulation/GUI wird MonoGame des Microsoft XNA 4.x Frameworks verwendet, um einfache Cross-Plattform Games entwickeln zu können; dadurch wird auch eine komfortable und einfache Konfiguration der Simulationsparameter aus Punkt 1.2 Qulitätsziele gewährleistet
+
+
+
+
 # 5. Bausteinsicht  
   
 ## 5.1 Whitebox Gesamtsystem  

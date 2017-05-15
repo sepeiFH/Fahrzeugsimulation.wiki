@@ -8,6 +8,7 @@ Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren ein
 
   
 ## 1.3 Stakeholder
+![Stakeholder](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/stakeholder.PNG)
 
 # 2 Randbedingungen
 Folgende Randbedingungen sind zusätzlich zu den Punkten aus den Kapiteln 2 (siehe Softwaredesigndoku) einzuhalten:  

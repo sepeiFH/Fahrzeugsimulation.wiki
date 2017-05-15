@@ -21,6 +21,7 @@ Die Architektur samt Komponenten/Module und deren Aufgaben ist in der Dokumentat
 
 ## 3.1 Fahrzeug
 Zu dieser Komponente gehören die geplanten Fahrzeugarten, wie Autos, LKWs und Motorräder. Die Fahrzeuge bewegen sich unter Beachtung von Verkehrsregeln, diverser Kreuzungen und anderen Verkehrsteilnehmer selbstständig auf der definierten Straßenkarte (siehe Kapitel 3.4 GUI). Dies führt dazu, dass die Fahrzeuge selbst entscheiden, ob sie beschleunigen, bremsen oder in eine bestimmte Straße abhängig vom Ampelstatus und Kreuzungsart abbiegen. Dieses Modul kommuniziert laut Architekuturdiagramm mit einer von der Simulationskomponente angebotenen Schnittstelle.  
-Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente:  
+Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die einzelnen Klassenparamter- und funktionen in der Dokumentation Implementierung zu finden sind:  
 
-![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)
+![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
+## 3.2 TrafficLight

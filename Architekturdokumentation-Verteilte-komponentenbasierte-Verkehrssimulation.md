@@ -41,12 +41,12 @@ Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:
 
 
 # 5. Bausteinsicht  
-Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponenten
+Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponenten.
 ## 5.1 Whitebox Gesamtsystem  
   
 ![Softwarearchitektur der Simulation](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Architektur.PNG)
 
-Die gezeigte Abbildung stellen die drei doppelt linierten Bereiche jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung und das GUI Modul. Zudem hat die Simulation noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.
+Die gezeigte Abbildung stellt die drei doppelt linierten Bereiche jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.
 
 Es werden vier Module verwendet:  
 **1) GUI**    

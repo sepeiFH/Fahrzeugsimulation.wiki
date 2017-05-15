@@ -31,7 +31,7 @@ Folgende Randbedingungen sind zusätzlich zu den Punkte aus den Kapiteln 1.1 und
 ![Randbedingungen](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sh.PNG)
 
 ## 2.2 Organisatorische Randbedingungen  
-Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie).  
+Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie) und die arc42-Template als Vorlage verwenden.
 Ebenso gibt es keine Richtlinien für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
 
 

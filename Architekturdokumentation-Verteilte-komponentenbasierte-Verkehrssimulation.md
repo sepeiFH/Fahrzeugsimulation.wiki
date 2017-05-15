@@ -6,34 +6,32 @@ Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren ein
 
 ## **1.2 Qualitätsziele**  
 
-Hier gehört eine Tabelle mit drei bis fünf wichtigsten Qualitätszielen.
- Wie kann man hier eine Tabelle einfügen (außer Screenshot aus einem Wordfile z.B.)
-Siehe: http://lmgtfy.com/?q=github+wiki+table erster Eintrag unter dem Eintrag Table.
   
 ## 1.3 Stakeholder
 
- siehe 1.2
-
 # 2 Randbedingungen
-Folgende Randbedingungen sind zusätzlich zu den Punkte aus den Kapiteln 1.1 und 1.2 unbedingt einzuhalten.
+Folgende Randbedingungen sind zusätzlich zu den Punkte aus den Kapiteln 1.1 und 1.2 einzuhalten.
 
 ## 2.1 Technische Randbedingungen  
   
 ![Randbedingungen](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sh.PNG)
 
 ## 2.2 Organisatorische Randbedingungen  
-Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie) und die arc42-Template als Vorlage verwenden.
-Ebenso gibt es keine Richtlinien für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
+Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie) und die arc42-Template für dieses Projekt soweit wie möglich verwenden. Ebenso gibt es keine Richtlinien für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
 
 
 ## 2.3 Konventionen  
   
 # 3. Kontextabgrenzung  
-  
+Die folgenden Unterkapitel beschreiben den Aufbau dieser Simulation. Die Softwarearchitektur ist so aufgebaut (abstrakt), dass diese Erweiterungen (Module usw.) zulässt.  
+
 ## 3.1 Fachlicher Kontext  
   
-## 3.2 Technischer- oder Verteilungskontext  
-  
+## 3.2 Technischer- oder Verteilungskontext 
+
+## 3.3 Externe Schnittstellen
+Die Applikation verwendet ein Protokoll, damit eine Kommunikation mit anderen Simulationen (siehe Doku Sofwaredesign Kapitel 2) möglich ist. 
+
 # 4. Lösungsstrategie  
   
 # 5. Bausteinsicht  

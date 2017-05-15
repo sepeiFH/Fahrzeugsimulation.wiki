@@ -15,7 +15,7 @@ Folgende Mitglieder sind bei diesem Projekt involviert:
 # 2 Randbedingungen
 Folgende Randbedingungen sind zusätzlich zu den Punkten aus den Kapiteln 2 (siehe Softwaredesigndoku) einzuhalten:  
 * Eingebundene Softwaremodule- bzw. komponenten  
-* Verwendete Frameworks (GUI)
+* Verwendete Frameworks (MonoGame Framework)
 
 ## 2.1 Technische Randbedingungen  
   
@@ -24,30 +24,24 @@ Folgende Randbedingungen sind zusätzlich zu den Punkten aus den Kapiteln 2 (sie
 ## 2.2 Organisatorische Randbedingungen  
 Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie) und das arc42-Template, soweit für dieses Projekt bezüglich der Kapitel zutreffend, verwenden. Ebenso gibt es keine Richtlinien für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
 
-
-## 2.3 Konventionen  
-  
 # 3. Kontextabgrenzung  
 Die folgenden Unterkapitel beschreiben den Aufbau dieser Simulation. Die Softwarearchitektur ist so aufgebaut (abstrakt), dass diese Erweiterungen (Module usw.) zulässt.  
 
 ## 3.1 Fachlicher Kontext  
-  
-## 3.2 Technischer- oder Verteilungskontext 
+Die Applikation verwendet eine Schnittstelle, um externe Fahrzeuge anderer Simulationen entgegennehmen zu können und zusätzlich die eigenen Fahrzeuge einer anderen Simulation bereitstellen zu können.
 
-## 3.3 Externe Schnittstellen
-Die Applikation verwendet ein Protokoll, damit eine Kommunikation mit anderen Simulationen (siehe Doku Sofwaredesign Kapitel 2) möglich ist. 
+## 3.2 Externe Schnittstellen
+Die Applikation verwendet ein Protokoll, damit eine Kommunikation mit anderen Simulationen (siehe Doku Sofwaredesign Kapitel 3.1 Fachlicher Kontext) möglich ist. 
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  
 * Das Projekt soll aus mehreren Komponenten bestehen, die u.A. eine unabhängige Entwicklung im Team ermöglichen soll  
 * Die Architektur muss einen hohen Grad an Abstraktion besitzen, damit in weitere Folge Änderungen/Erweiterungen ohne hohen Aufwand realisiert werden können. Dabei wurde die Architektur wie Kapitel 5.1 weiter unten in eigene Prozesse/Komponenten zerlegt, die miteinander über Schnittstellen kommunizieren.
-* Für die Simulation/GUI wird MonoGame des Microsoft XNA 4.x Frameworks verwendet, um einfache Cross-Plattform Games entwickeln zu können; dadurch wird auch eine komfortable und einfache Konfiguration der Simulationsparameter aus Punkt 1.2 Qulitätsziele gewährleistet
-
-
+* Für die Simulation/GUI wird MonoGame des Microsoft XNA 4.x Frameworks verwendet, um einfache Cross-Plattform Games entwickeln zu können; dadurch wird auch eine komfortable und einfache Konfiguration der Simulationsparameter aus Punkt 1.2 Qualitätsziele gewährleistet
 
 
 # 5. Bausteinsicht  
-  
+Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponenten
 ## 5.1 Whitebox Gesamtsystem  
   
 ![Softwarearchitektur der Simulation](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Architektur.PNG)

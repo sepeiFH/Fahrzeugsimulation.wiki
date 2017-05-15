@@ -5,9 +5,11 @@ Diese Dokumentation beschreibt die Softwarearchitektur einer verteilten komponen
 Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren einer Verkeherssimulation, die diverse Anforderungen erfüllen soll, die im Dokument ,,Dokumentation Softwaredesign" in Kapitel 2 zu finden sind. Dabei sind Entwicklungsdokumente, wie die Dokumentation der Softwarearchitektur (dieses Dokument), des Softwaredesigns und der Implementierung zu erstellen.
 
 ## **1.2 Qualitätsziele**  
+Die folgende Tabelle gibt einen kurzen Überblick über die Qualitätsziele dieses Projekts.
 ![Qualitaetsziele](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/qualitaetsziele.PNG)
   
 ## 1.3 Stakeholder
+Folgende Mitglieder sind bei diesem Projekt involviert:
 ![Stakeholder](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/stakeholder.PNG)
 
 # 2 Randbedingungen

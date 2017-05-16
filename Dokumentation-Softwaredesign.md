@@ -40,6 +40,7 @@ Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und 
 ![Base](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Base.png)
 
 ### 3.3.2 Utilities  
+![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)
 
 ## 3.4 GUI
 ![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)

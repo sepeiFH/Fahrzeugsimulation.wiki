@@ -27,7 +27,7 @@ Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die
 ![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
   
 ## 3.2 Ampelsteuerung (TrafficLight)  
-Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung hier übernommen und diese anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumenation Implementierung zu finden.
+Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung hier übernommen und diese anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumentation Implementierung zu finden.
 
 ![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
 
@@ -36,14 +36,15 @@ Die Verkehrssimulation ist, wie in der Architekturdokumentation beschrieben, ein
 Die Simulation beinhaltet folgende Teilkomponenten: 
   
 ### 3.3.1 Base  
-Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und Schnittstellen in der Implementierungsdokumentation genauer nachgelesen werden können:
+Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und Schnittstellen in der Dokumentation Implementierung genauer nachgelesen werden können.  
+
 ![Base](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Base.png)
 
 ### 3.3.2 Utilities  
 ![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)
 
 ## 3.4 GUI
-Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Framework entwickelt. Diese ist einfach aufgebaut und bietet dem Benutzer eine einfache Benutzerschnittstelle. Zur Kommnikation mit der Simulation ist ebenfalls, wie erwähnt, eine Schnittstelle definiert, die in der Dokumenation Implementierung genauer beschrieben ist.
+Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Framework entwickelt. Diese ist einfach aufgebaut und bietet dem Benutzer eine einfache Benutzerschnittstelle. Zur Kommunikation mit der Simulation ist ebenfalls, wie erwähnt, eine Schnittstelle definiert, die in der Dokumentation Implementierung genauer beschrieben ist.
 Folgende Beziehungen sind zwischen den Klassen gegeben:  
   
 ### 3.4.1 Game1
@@ -52,7 +53,7 @@ Die Klasse Game1 implementiert alle notwendigen Funktionen, die für die Darstel
 ![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)  
   
 ### 3.4.2 Helper
-Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Elemente implementieren. Weitere Details sind wieder in der Dokumenation Implementierung zu finden.  
+Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Elemente implementieren. Weitere Details sind wieder in der Dokumentation Implementierung zu finden.  
 
 ![Helper](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Helper.png)
 

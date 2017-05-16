@@ -27,7 +27,7 @@ Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die
 ![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
   
 ## 3.2 Ampelsteuerung (TrafficLight)  
-Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein.  
+Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung hier übernommen und diese anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumenation Implementierung zu finden.
 
 ![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
 
@@ -47,10 +47,12 @@ Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Fram
 Folgende Beziehungen sind zwischen den Klassen gegeben:  
   
 ### 3.4.1 Game1
-Die Klasse Game1 implementiert alle notwendigen Funktionen, die für die Darstellung des Straßennetzes, diverser Ampeln und der Verkehrsteilnehmer notwendig ist. Dabei wird die vom Interface IDisposable angebotene Methode implementiert.
+Die Klasse Game1 implementiert alle notwendigen Funktionen, die für die Darstellung des Straßennetzes, diverser Ampeln und der Verkehrsteilnehmer notwendig ist. Dabei wird die vom Interface IDisposable angebotene Methode implementiert. 
+
 ![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)  
   
 ### 3.4.2 Helper
-Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Elemente implementieren.  
+Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Elemente implementieren. Weitere Details sind wieder in der Dokumenation Implementierung zu finden.  
 
+![Helper](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Helper.png)
 

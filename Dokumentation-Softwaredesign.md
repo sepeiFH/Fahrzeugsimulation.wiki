@@ -25,7 +25,7 @@ Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die
 
 ![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
 ## 3.2 TrafficLight
-
+![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
 
 ## 3.3 Verkehrssimulation  
 ## 3.4 GUI

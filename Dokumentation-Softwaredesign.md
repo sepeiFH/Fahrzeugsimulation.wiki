@@ -45,9 +45,10 @@ In den folgenden Klassen sind diverse Konfigurationen enthalten, die für die Si
 
 ![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)  
 
-### 3.3.3 SimulatorService
-Diese Klasse steht in Beziehung zu allen Klassen, die in den vorherigen Kapiteln 3.3.1 und 3.3.2 beschrieben wurden, und ist für die gesamte Simulationslogik zuständig.  
+### 3.3.3 WCFInterfaces  
+Diese Komponente mit der Klasse Simulator Service steht in Beziehung zu allen Klassen, die in den vorherigen Kapiteln 3.3.1 und 3.3.2 beschrieben wurden, und ist für die gesamte Simulationslogik zuständig.  
 
+![WCFInteface](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_WCFInterfaces.png)  
 
 ## 3.4 GUI
 Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Framework entwickelt. Diese ist einfach aufgebaut und bietet dem Benutzer eine einfache Benutzerschnittstelle. Zur Kommunikation mit der Simulation ist ebenfalls, wie erwähnt, eine Schnittstelle definiert, die in der Dokumentation Implementierung genauer beschrieben ist.

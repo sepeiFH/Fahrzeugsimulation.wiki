@@ -43,4 +43,14 @@ Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und 
 ![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)
 
 ## 3.4 GUI
-![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)
+Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Framework entwickelt. Diese ist einfach aufgebaut und bietet dem Benutzer eine einfache Benutzerschnittstelle. Zur Kommnikation mit der Simulation ist ebenfalls, wie erwähnt, eine Schnittstelle definiert, die in der Dokumenation Implementierung genauer beschrieben ist.
+Folgende Beziehungen sind zwischen den Klassen gegeben:  
+  
+### 3.4.1 Game1
+Die Klasse Game1 implementiert alle notwendigen Funktionen, die für die Darstellung des Straßennetzes, diverser Ampeln und der Verkehrsteilnehmer notwendig ist. Dabei wird die vom Interface IDisposable angebotene Methode implementiert.
+![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)  
+  
+### 3.4.2 Helper
+Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Elemente implementieren.  
+
+

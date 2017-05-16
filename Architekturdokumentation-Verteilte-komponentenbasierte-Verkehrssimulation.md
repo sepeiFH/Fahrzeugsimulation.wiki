@@ -54,11 +54,11 @@ Es werden vier Module verwendet:
 * Anwendung wird grafisch dargestellt  
 * Pollt die Aktualisierung der darzustellenden Teile von der Simulation
  
-**2) Verkehrsregelung**  
+**2) Ampelsteuerung**  
 * Stellt einen eigenen Prozess dar  
 * Es gibt eine Instanz der Verkehrsregelung für die Anwendung, die zentral alle (auf den Kreuzungen verteilten) Lichtanlagen und Verkehrszeichen steuert  
 * Die Verkehrszeichen sind parametrisierbar  
-* Regelt die Lichtsteueranlage, so dass alle Ampeln synchron laufen  
+* Regelt die Lichtsteueranlage, sodass alle Ampeln synchron laufen  
 * Übernimmt zudem die Verteilung der passiven/statischen Verkehrszeichen auf die Kreuzungen
 
 Folgende Module laufen in einen Prozess:  

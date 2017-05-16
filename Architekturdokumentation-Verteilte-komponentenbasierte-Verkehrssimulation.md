@@ -59,11 +59,11 @@ Es werden vier Module verwendet:
 * Es gibt eine Instanz der Verkehrsregelung für die Anwendung, die zentral alle (auf den Kreuzungen verteilten) Lichtanlagen und Verkehrszeichen steuert  
 * Die Verkehrszeichen sind parametrisierbar  
 * Regelt die Lichtsteueranlage, so dass alle Ampeln synchron laufen  
-* Übernimmt zudem die Verteilung der passiven/statischen Verkehrszeichen auf die Kreuzungen.
+* Übernimmt zudem die Verteilung der passiven/statischen Verkehrszeichen auf die Kreuzungen
 
 Folgende Module laufen in einen Prozess:  
 **3) Fahrzeug** 
-* Fahrzeuge sind parametrisierbar.  
+* Fahrzeuge sind parametrisierbar 
 	    - Fahrzeugverhalten: variabel, zufällig, individuell  
 	    - Fahrzeuganzahl  
 * Verschiedene Typen: 
@@ -78,7 +78,7 @@ Folgende Module laufen in einen Prozess:
 * Nimmt die verschiedenen Typen (Kreuzungen/Fahrzeuge) auf
 * Regelt die Anzahl der zufahrenden Fahrzeuge
 * Verwaltet die Konfigurationsdaten
-* Stellt die Schnittstellen zu den drei anderen Modulen
+* Stellt die Schnittstellen den Modulen Ampelsteuerung, Fahrzeug und GUI zur Verfügung
 
 
 ## 5.2 Ebene 1  

@@ -80,33 +80,14 @@ Folgende Module laufen in einen Prozess:
 * Verwaltet die Konfigurationsdaten
 * Stellt die Schnittstellen den Modulen Ampelsteuerung, Fahrzeug und GUI zur Verfügung
 
-
 ## 5.2 Ebene 1  
-  
-## 5.3 Ebene 2  
-  
-## 5.4 Ebene 3  
-  
+   
 # 6. Laufzeitsicht
 
 ## 6.1 Szenario 1
-
-## 6.2 Szenario 2
-
-# 7.Verteilungssicht  
   
-## 7.1 Infrastruktur Ebene 1  
+# 7. Entwurfsentscheidungen  
   
-## 7.2 Infrastruktur Ebene 2  
-  
-# 8. Querschnittliche Konzepte  
-  
-# 9. Entwurfsentscheidungen  
-  
-# 10. Qualitätsanforderungen  
-  
-## 10.1 Qualitätszsenarien 
- 
-# 11. Risiken  
+# 8. Risiken  
   
   

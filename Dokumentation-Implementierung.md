@@ -152,6 +152,114 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
   
    **Return value:** 
    * void  
+ 
+# 3. Komponente Simulation  
+## 3.1 Utilities- Klasse Utils  
+### 3.1.1 public static double GetDistanceSqr(double x, double y, double x1, double y1)  
+  **Description:**  
+     Get the distance squared between two points
+  
+   **Parameters:**
+   * **point1:** point one  
+   * **point2:** point two
+
+   **Return value:** 
+   * double: distance  
+  
+### 3.1.2 public static double GetDistance(Point point1, Point point2)  
+  **Description:**  
+    Get the distance between two points  
+
+   **Parameters:**
+   * **point1:** point one  
+   * **point2:** point two
+
+   **Return value:** 
+   * double: distance  
+
+# 4.Komponente GUI  
+## 4.1 Helper- Klasse Utils  
+### 4.1.1 public static double GetDistanceSqr(Point point1, Point point2)  
+   **Description:**  
+     Get the distance squared between two points
+  
+   **Parameters:**
+   * **point1:** point one  
+   * **point2:** point two
+
+   **Return value:** 
+   * double: distance  
+
+### 4.1.2 public static double GetDistance(Point point1, Point point2)  
+   **Description:**  
+    Get the distance between two points  
+
+   **Parameters:**
+   * **point1:** point one  
+   * **point2:** point two
+
+   **Return value:** 
+   * double: distance 
+ 
+## 4.2 Klasse Game1  
+## 4.2.1 protected override void Initialize()  
+   **Description:**  
+    Allows the game to perform any initialization it needs to before starting to run. This is where it can query for any 
+    required services and load any non-graphic related content.  Calling base.Initialize will enumerate through any 
+    components and initialize them as well.
+  
+   **Parameters:**
+   * none
+  
+   **Return value:** 
+   * void  
+  
+## 4.2.2  protected override void LoadContent()  
+   **Description:**  
+    LoadContent will be called once per game and is the place to load all of your content.
+  
+   **Parameters:**
+   * none
+  
+   **Return value:** 
+   * void  
+  
+## 4.2.3  protected override void UnloadContent() 
+   **Description:**  
+     UnloadContent will be called once per game and is the place to unload game-specific content.
+  
+   **Parameters:**
+   * none
+  
+   **Return value:** 
+   * void  
+  
+## 4.2.4  protected override void Update(GameTime gameTime)  
+   **Description:**  
+     Allows the game to run logic such as updating the world, checking for collisions, gathering input, and playing audio.
+  
+   **Parameters:**
+   * **gameTime:** Provides a snapshot of timing values
+  
+   **Return value:** 
+   * void  
+  
+## 4.2.5  protected override void Draw(GameTime gameTime)  
+   **Description:**  
+     This is called when the game should draw itself.
+  
+   **Parameters:**
+   * **gameTime:** Provides a snapshot of timing values
+  
+   **Return value:** 
+   * void  
+
+
+# 5.Komponente Fahrzeug
+
+  
+
+
 
  
 

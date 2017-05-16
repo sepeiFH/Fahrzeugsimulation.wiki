@@ -41,7 +41,13 @@ Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und 
 ![Base](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Base.png)
 
 ### 3.3.2 Utilities  
-![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)
+In den folgenden Klassen sind diverse Konfigurationen enthalten, die für die Simulation notwendig sind. Hier ist z.B. der Takt (Star/Stop-Funktion), Abstandsfunktionen und Parameter für die Fahrzeuge definiert.  
+
+![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)  
+
+### 3.3.3 SimulatorService
+Diese Klasse steht in Beziehung zu allen Klassen, die in den vorherigen Kapiteln 3.3.1 und 3.3.2 beschrieben wurden, und ist für die gesamte Simulationslogik zuständig.  
+
 
 ## 3.4 GUI
 Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Framework entwickelt. Diese ist einfach aufgebaut und bietet dem Benutzer eine einfache Benutzerschnittstelle. Zur Kommunikation mit der Simulation ist ebenfalls, wie erwähnt, eine Schnittstelle definiert, die in der Dokumentation Implementierung genauer beschrieben ist.

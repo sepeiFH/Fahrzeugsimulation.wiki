@@ -24,7 +24,7 @@ Zu dieser Komponente gehören die geplanten Fahrzeugarten, wie Autos, LKWs und M
 Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die einzelnen Klassenparamter- und funktionen in der Dokumentation Implementierung zu finden sind:  
 
 ![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
-## 3.2 TrafficLight
+## 3.2 Ampelsteuerung (TrafficLight)
 ![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
 
 ## 3.3 Verkehrssimulation  

@@ -1,15 +1,4 @@
-                                                  **SOFTWARE-ARCHITEKTUREN**
-                                               **DOKUMENTATION SOFTWAREDESIGN**
-                                                **PROJEKT VERKEHRSSIMULATION**
-                                               
-                               durchgeführt am Studiengang Informationstechnik & Systemmanagement  
-                                                             an der  
-                                                   Fachhochschule Salzburg GmbH  
-                
-                                                         vorgelegt von
-                          Sebastian Unterhitzenberger, Sebastian Buchegger, Johannes Probst, Zeljko Crnogocevic
-                                                          
-
+                        
 # 1.  Einführung
 Dieses Dokument dient zur Beschreibung des Softwaredesigns im Rahmen des Projekts Verkehrssimulation. Inhalte dieses Dokuments sind detailliertere Erklärungen zur Dokumentation der Softwarearchitektur dieses Projektes (siehe Dokumentation Architekturdokumentation Verteilte komponentenbasierte Verkehrssimulation Kapitel 5.1). Darunter wird die Kommunikation zwischen den jeweiligen Komponenten beschrieben und zur Visualisierung der Relationen zwischen den Klassen dazugehörige Klassendiagramme der einzelnen Module dargestellt.  
 
@@ -32,18 +21,25 @@ Als Erweiterung müssen zusätzlich folgende Punkte realisiert werden:
 Die Architektur samt Komponenten/Module und deren Aufgaben ist in der Dokumentation Architekturdokumentation Verteilte komponentenbasierte Verkehrssimulation im Kapitel 5.1 dargestellt. In den folgenden Abschnitten werden zur besseren Nachvollziehbarkeit der innere Aufbau der einzelnen Komponenten mittels Klassendiagrammen näher erläutert.
 
 ## 3.1 Fahrzeug
-Zu dieser Komponente gehören die geplanten Fahrzeugarten, wie Autos, LKWs und Motorräder. Die Fahrzeuge bewegen sich unter Beachtung von Verkehrsregeln, diverser Kreuzungen und anderen Verkehrsteilnehmer selbstständig auf der definierten Straßenkarte (siehe Kapitel 3.4 GUI). Dies führt dazu, dass die Fahrzeuge selbst entscheiden, ob sie beschleunigen, bremsen oder in eine bestimmte Straße abhängig vom Ampelstatus und Kreuzungsart abbiegen. Dieses Modul kommuniziert laut Architekuturdiagramm mit einer von der Simulationskomponente angebotenen Schnittstelle.  
+Zu dieser Komponente gehören die geplanten Fahrzeugarten, wie Autos, LKWs und Motorräder. Die Fahrzeuge bewegen sich unter Beachtung von Verkehrsregeln, diverser Kreuzungen und anderen Verkehrsteilnehmer selbstständig auf der definierten Straßenkarte (siehe Kapitel 3.4 GUI). Dies führt dazu, dass die Fahrzeuge selbst entscheiden, ob sie beschleunigen, bremsen oder in eine bestimmte Straße abhängig vom Ampelstatus und der Kreuzungsart abbiegen. Dieses Modul kommuniziert laut Architekuturdiagramm mit einer von der Simulationskomponente angebotenen Schnittstelle.  
 Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die einzelnen Klassenparamter- und funktionen in der Dokumentation Implementierung zu finden sind:  
 
 ![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
-## 3.2 Ampelsteuerung (TrafficLight)
+  
+## 3.2 Ampelsteuerung (TrafficLight)  
+Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein.  
+
 ![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
 
 ## 3.3 Verkehrssimulation  
-### 3.3.1 Klasse Base  
+Die Verkehrssimulation ist, wie in der Architekturdokumentation beschrieben, ein eigener Prozess (Executable) und kommuniziert mit den Komponenten Ampelsteuerung, Fahrzeug und GUI über definierte Schnittstellen (siehe Dokumentation Implementierung), um sich die notwendigen Informationen zu holen.
+Die Simulation beinhaltet folgende Teilkomponenten: 
+  
+### 3.3.1 Base  
+Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und Schnittstellen in der Implementierungsdokumentation genauer nachgelesen werden können:
 ![Base](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Base.png)
 
-### Klasse Utilities  
+### 3.3.2 Utilities  
 
 ## 3.4 GUI
 ![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)

@@ -66,6 +66,8 @@ Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Ele
 
 # 4. Anleitung zum Starten der Simulation  
 Dieser Abschnitt beschreibt, wie die Simulation gestartet werden kann.
-Im ersten Schritt wird die Datei Simulation.exe im Projekt Simulation als Administrator ausgeführt. Anschließend erscheint ein neues Fenster, in dem die Bestätigung des erfolgreichen Starts zu sehen sein soll.  
+Im ersten Schritt wird die Datei Simulation.exe im Projekt Simulation (Ordner Simulator ->bin -> Debug) als Administrator ausgeführt. Anschließend erscheint ein neues Fenster, in dem die Bestätigung des erfolgreichen Starts zu sehen sein soll.  
+
+
 Als nächstes wird der Prozess Ampelsteuerung gestartet: Dazu kann das Visual Studio-Projekt TrafficControl wie gewöhnlich ausgeführt werden.  
 Zum Schluss wird noch die GUI (Projekt Softwarearchitektur) ausgeführt und die Simulation startet.

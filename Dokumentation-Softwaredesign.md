@@ -55,7 +55,7 @@ Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Fram
 Folgende Beziehungen sind zwischen den Klassen gegeben:  
   
 ### 3.4.1 Game1
-Die Klasse Game1 implementiert alle notwendigen Funktionen, die für die Darstellung des Straßennetzes, diverser Ampeln und der Verkehrsteilnehmer notwendig ist. Dabei wird die vom Interface IDisposable angebotene Methode implementiert. 
+Die Klasse Game1 implementiert alle notwendigen Funktionen, die für die Darstellung des Straßennetzes, diverser Ampeln und der Verkehrsteilnehmer notwendig ist. Dabei vom Interface IDisposable angebotene Methode wichtig. 
 
 ![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)  
   

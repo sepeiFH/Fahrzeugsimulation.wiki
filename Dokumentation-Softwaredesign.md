@@ -22,17 +22,17 @@ Die Architektur samt Komponenten/Module und deren Aufgaben ist in der Dokumentat
 
 ## 3.1 Fahrzeug
 Zu dieser Komponente gehören die geplanten Fahrzeugarten, wie Autos, LKWs und Motorräder. Die Fahrzeuge bewegen sich unter Beachtung von Verkehrsregeln, diverser Kreuzungen und anderen Verkehrsteilnehmer selbstständig auf der definierten Straßenkarte (siehe Kapitel 3.4 GUI). Dies führt dazu, dass die Fahrzeuge selbst entscheiden, ob sie beschleunigen, bremsen oder in eine bestimmte Straße abhängig vom Ampelstatus und der Kreuzungsart abbiegen. Dieses Modul kommuniziert laut Architekuturdiagramm mit einer von der Simulationskomponente angebotenen Schnittstelle.  
-Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die einzelnen Klassenparamter- und funktionen in der Dokumentation Implementierung zu finden sind:  
+Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die einzelnen Klassenparameter- und funktionen in der Dokumentation Implementierung im Kapitel Fahrzeuge zu finden sind:  
 
 ![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
   
 ## 3.2 Ampelsteuerung (TrafficLight)  
-Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung (TrafficLightGroups) hier übernommen und diese anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumentation Implementierung zu finden.
+Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung (TrafficLightGroups) hier übernommen und diese anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumentation Implementierung im Kapitel Ampelsteuerung zu finden.
 
 ![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
 
 ## 3.3 Verkehrssimulation  
-Die Verkehrssimulation ist, wie in der Architekturdokumentation beschrieben, ein eigener Prozess (Executable) und kommuniziert mit den Komponenten Ampelsteuerung, Fahrzeug und GUI über definierte Schnittstellen (siehe Dokumentation Implementierung), um sich die notwendigen Informationen zu holen.
+Die Verkehrssimulation ist, wie in der Architekturdokumentation beschrieben, ein eigener Prozess (Executable) und kommuniziert mit den Komponenten Ampelsteuerung, Fahrzeug und GUI über definierte Schnittstellen (siehe Dokumentation Implementierung Kapitel Simulation), um sich die notwendigen Informationen zu holen.
 Die Simulation beinhaltet folgende Teilkomponenten: 
   
 ### 3.3.1 Base  
@@ -51,7 +51,7 @@ Diese Komponente mit der Klasse Simulator Service steht in Beziehung zu allen Kl
 ![WCFInteface](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_WCFInterfaces.png)  
 
 ## 3.4 GUI
-Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Framework entwickelt. Diese ist einfach aufgebaut und bietet dem Benutzer eine einfache Benutzerschnittstelle. Zur Kommunikation mit der Simulation ist ebenfalls, wie erwähnt, eine Schnittstelle definiert, die in der Dokumentation Implementierung genauer beschrieben ist.
+Die GUI stellt ebenfalls einen eigenen Prozess dar und ist mit dem MonoGame Framework entwickelt. Diese ist einfach aufgebaut und bietet dem Benutzer eine einfache Benutzerschnittstelle. Zur Kommunikation mit der Simulation ist ebenfalls, wie erwähnt, eine Schnittstelle definiert, die in der Dokumentation Implementierung im Kapitel GUI genauer beschrieben ist.
 Folgende Beziehungen sind zwischen den Klassen gegeben:  
   
 ### 3.4.1 Game1

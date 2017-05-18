@@ -28,7 +28,12 @@ Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine
 Die folgenden Unterkapitel beschreiben den Aufbau dieser Simulation. Die Softwarearchitektur ist so aufgebaut (abstrakt), dass diese prinzipiell weitere Module zulässt.  
 
 ## 3.1 Fachlicher Kontext  
-Die Applikation verwendet eine Schnittstelle, um externe Fahrzeuge anderer Simulationen entgegennehmen zu können und zusätzlich die eigenen Fahrzeuge einer anderen Simulation bereitstellen zu können.
+Die Applikation verwendet eine Schnittstelle, um externe Fahrzeuge anderer Simulationen entgegennehmen zu können und zusätzlich die eigenen Fahrzeuge einer anderen Simulation bereitstellen zu können.  
+
+- Kommunikation mit anderen Domänen
+  
+## 3.2 Technischer Kontext
+Technologiebeschreibung, keine Implementierungsdetails
 
 ## 3.2 Externe Schnittstellen
 Die Applikation verwendet ein Protokoll, damit eine Kommunikation mit anderen Simulationen (siehe Doku Softwaredesign) möglich ist. 

@@ -78,14 +78,13 @@ Folgende Module laufen in einen Prozess:
 * Nimmt die verschiedenen Typen (Kreuzungen/Fahrzeuge) auf
 * Regelt die Anzahl der zufahrenden Fahrzeuge
 * Verwaltet die Konfigurationsdaten
-* Stellt die Schnittstellen den Modulen Ampelsteuerung, Fahrzeug und GUI zur Verfügung
+* Stellt die Schnittstellen den Modulen Ampelsteuerung, Fahrzeug und GUI zur Verfügung  
+  
+Konfigurationsdatei:  
+In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
 
 ## 5.2 Ebene 1  
-   
-# 6. Laufzeitsicht
 
-## 6.1 Szenario 1
-  
   
 # 8. Risiken  
   

@@ -86,7 +86,6 @@ Folgende Module laufen in einen Prozess:
 
 ## 6.1 Szenario 1
   
-# 7. Entwurfsentscheidungen  
   
 # 8. Risiken  
   

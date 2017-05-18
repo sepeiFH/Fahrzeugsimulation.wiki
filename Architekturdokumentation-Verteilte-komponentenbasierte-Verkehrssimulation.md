@@ -83,8 +83,8 @@ Folgende Module laufen in einen Prozess:
 Konfigurationsdatei:  
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
 
-## 5.2 Ebene 1  
-
+## 5.2 Ebene 2  
+![Ebene2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/architektur_ebene3.PNG)
   
 # 8. Risiken  
   

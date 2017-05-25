@@ -50,16 +50,21 @@ Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponent
 ## 5.1 Whitebox Gesamtsystem  
   
 ![Softwarearchitektur der Simulation](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Architektur.PNG)
-                                                 Architektur V.1
+                                                   
+                                                  Architektur V.1
 
 Die gezeigte Abbildung stellt die drei doppelt linierten Bereiche jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
   
-Folgende Abbildung zeigt die erweiterte Architektur (Version 2). In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur (siehe Archtitekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt. Diese Packages entsprechen in den jeweiligen VisualStudio-Projekten den dort enthaltenen Ordnern in den Projektmappen.  
+Folgende Abbildung zeigt die erweiterte Architektur (Version 2). In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur (siehe Architekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt. Diese Packages entsprechen in den jeweiligen VisualStudio-Projekten den dort enthaltenen Ordnern in den Projektmappen.  
 
 ![architekturv2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Architektur.png)  
-                                                 Architektur V.2  
+                                                   Architektur V.2  
 
 
+
+## 5.2 Ebene 2  
+Wie in Ebene 2 im obigen Architekturdiagramm ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, den Aufbau der Verkehrssimulation dar:  
+ 
 Es werden vier Module verwendet:  
 **1) GUI**    
 * Stellt einen eigenen Prozess dar  
@@ -94,10 +99,6 @@ Folgende Module laufen in einen Prozess:
   
 Konfigurationsdatei:  
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
-
-## 5.2 Ebene 2  
-Folgende Abbildung zeigt eine detailliertere Aufteilung (Ebene 2) der vorhin gezeigten Architekturmodule:
-![Ebene2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/architektur_ebene3.PNG)
   
 # 8. Risiken  
   

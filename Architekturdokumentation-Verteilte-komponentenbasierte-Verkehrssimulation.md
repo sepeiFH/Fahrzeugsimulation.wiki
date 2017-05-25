@@ -98,7 +98,7 @@ Folgende Module laufen in einen Prozess:
 * Verwaltet die Konfigurationsdaten
 * Stellt die Schnittstellen den Modulen Ampelsteuerung, Fahrzeug und GUI zur Verfügung  
   
-Konfigurationsdatei:  
+**Konfigurationsdatei:**  
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
   
 # 8. Risiken  

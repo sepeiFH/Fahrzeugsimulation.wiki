@@ -55,7 +55,7 @@ Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponent
 
 Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
   
-Folgende Abbildung zeigt die erweiterte Architektur (Version 2). In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur (siehe Architekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben.
+Folgende Abbildung zeigt die erweiterte Architektur (Version 2). In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur (siehe Architekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt.
 
 ![architekturv2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Architektur.png)  
                                                   
@@ -63,7 +63,7 @@ Folgende Abbildung zeigt die erweiterte Architektur (Version 2). In der Ebene Ko
 
 
 
-## 5.2 Ebene 2  
+## 5.2 Ebene 1  
 Wie in Ebene 2 im obigen Architekturdiagramm ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, den Aufbau der Verkehrssimulation dar:  
  
 Es werden vier Module verwendet:  
@@ -101,6 +101,9 @@ Folgende Module laufen in einen Prozess:
 **Konfigurationsdatei:**  
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
   
+## Ebene 2 
+In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu sehen. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben.  
+
 # 8. Risiken  
   
   

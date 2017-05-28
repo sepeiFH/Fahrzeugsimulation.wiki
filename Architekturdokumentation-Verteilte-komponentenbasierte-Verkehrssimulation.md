@@ -51,7 +51,7 @@ Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponent
   
 ![architekturV1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/architekturV1.PNG)  
                                              
-                                         Architektur V.1  
+                                         Abb.1: Architektur V.1  
 
 Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
   
@@ -59,7 +59,7 @@ Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detail
 
 ![architekturv2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Architektur.png)  
                                                   
-                                         Architektur V.2  
+                                         Abb.2: Architektur V.2  
 
 
 
@@ -104,7 +104,16 @@ In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs vo
 ## 5.3 Ebene 2 
 In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu sehen. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben. Die roten Verbindungspfeile kennzeichnen, wie der Informationsfluss zwischen den einzelnen Packages erfolgt (welche Klasse bekommt Parameter etc. von einer anderen Klasse).
   
-# 7. Laufzeitsicht
+# 7. Laufzeitsicht  
+Um einen besseren Überblick über die internen Abläufe zwischen den einzelnen Komponenten aus Ebene 1 zu bekommen, dienen folgende Unterkapitel.  
+  
+## 7.1 Kommunikation zwischen internen Komponenten
+Das folgende Sequenzdiagramm zeigt den Ablauf zwischen den vier genannten Modulen aus Ebene 1. Die GUI steht im engen Informationsaustausch mit der Simulation, d.h. die GUI fordert von der Simulation die nötigen Parameter bzw. Objekte an, um diese in einem bestimmten Takt auf der Straßenkarte aktualisieren und darstellen zu können. Parameter oder Objekte sind 
+der aktuelle Lichstatus einer Ampelgruppe pro Kreuzung oder die verschiedenen Fahrzeugarten, die auf die Ampelzustände, Kreuzungsart und andere Fahrzeuge achten. Anschließend fragt die Simulation die geforderten Details der GUI über die jeweilige Komponente ab, die diese Informationen zur Verfügung stellen. Im letzten Schritt gibt die Simulation die aktualisierten Details an die GUI wieder zurück und diese zeichnet anschließend nach einer Überprüfung der IDs (von Fahrzeugen, Ampelgruppen und Straßen/Kreuzungen) im XML-File die Objekte auf der Straßenkarte.  
+![sequenzdiagramm1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sqeuencediagram_all_components.PNG)  
+                                          
+                                          Abb.3: Ablauf zwischen den Modulen
+       
 # 8. Risiken  
   
   

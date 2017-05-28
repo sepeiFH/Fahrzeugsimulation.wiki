@@ -13,7 +13,7 @@ Folgende Mitglieder sind bei diesem Projekt involviert:
 ![Stakeholder](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/stakeholder.PNG)
 
 # 2 Randbedingungen
-Folgende Randbedingungen sind zusätzlich zu den Punkten aus den Kapiteln 2 (siehe Softwaredesigndoku) einzuhalten:  
+Folgende Randbedingungen sind zusätzlich zu den Punkten aus Kapitel 2 (siehe Dokumentation Softwaredesign) einzuhalten:  
 * Eingebundene Softwaremodule- bzw. komponenten  
 * Verwendete Frameworks (MonoGame Framework)
 
@@ -22,7 +22,7 @@ Folgende Randbedingungen sind zusätzlich zu den Punkten aus den Kapiteln 2 (sie
 ![Randbedingungen](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sh.PNG)
 
 ## 2.2 Organisatorische Randbedingungen  
-Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie) und das arc42-Template, soweit für dieses Projekt bezüglich der Kapitel zutreffend, verwenden. Ebenso gibt es keine Richtlinien für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
+Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie) und das arc42-Template, soweit für dieses Projekt bezüglich der Kapitel zutreffend, verwenden. Ebenso gibt es keine Richtlinien bezüglich Tools für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
 
 # 3. Kontextabgrenzung  
 Die folgenden Unterkapitel beschreiben den Aufbau dieser Simulation. Die Softwarearchitektur ist so aufgebaut (abstrakt), dass diese prinzipiell weitere Module zulässt.  

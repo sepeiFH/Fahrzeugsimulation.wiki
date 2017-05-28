@@ -41,7 +41,7 @@ Die Applikation verwendet ein Protokoll, damit eine Kommunikation mit anderen Si
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  
 * Das Projekt soll aus mehreren Komponenten bestehen, die u.A. eine unabhängige Entwicklung im Team ermöglichen soll  
-* Die Architektur muss einen hohen Grad an Abstraktion besitzen, damit in weitere Folge Änderungen/Erweiterungen ohne hohen Aufwand realisiert werden können. Dabei wurde die Architektur wie Kapitel 5.1 weiter unten in eigene Prozesse/Komponenten zerlegt, die miteinander über Schnittstellen kommunizieren.
+* Die Architektur muss einen hohen Grad an Abstraktion besitzen, damit in weitere Folge Änderungen/Erweiterungen ohne hohen Aufwand realisiert werden können. Dabei wurde die Architektur, wie in Kapitel 5 ersichtlich, in eigene Komponenten zerlegt, die miteinander über Schnittstellen kommunizieren.
 * Für die Simulation/GUI wird MonoGame des Microsoft XNA 4.x Frameworks verwendet, um einfache Cross-Plattform Games entwickeln zu können; dadurch wird auch eine komfortable und einfache Konfiguration der Simulationsparameter aus Punkt 1.2 Qualitätsziele gewährleistet
 
 
@@ -101,6 +101,8 @@ Folgende Module laufen in einen Prozess:
 **Konfigurationsdatei:**  
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
   
+An dieser Stelle sie erwähnt, dass die Implementierungsdetails der erwähnten Module jeweils in den Dokumentationen Software Design und Implementierung zu finden sind.  
+
 ## 5.3 Ebene 2 
 In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu sehen. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben. Die roten Verbindungspfeile kennzeichnen, wie der Informationsfluss zwischen den einzelnen Packages erfolgt (welche Klasse bekommt Parameter etc. von einer anderen Klasse).
   

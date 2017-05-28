@@ -113,8 +113,8 @@ Um einen besseren Überblick über die internen Abläufe zwischen den einzelnen 
 Das folgende Sequenzdiagramm zeigt den Ablauf zwischen den vier genannten Modulen aus Ebene 1. Die GUI steht im engen Informationsaustausch mit der Simulation, d.h. die GUI fordert von der Simulation die nötigen Parameter bzw. Objekte an, um diese in einem bestimmten Takt auf der Straßenkarte aktualisieren und darstellen zu können. Parameter oder Objekte sind 
 der aktuelle Lichstatus einer Ampelgruppe pro Kreuzung oder die verschiedenen Fahrzeugarten, die auf die Ampelzustände, Kreuzungsart und andere Fahrzeuge achten. Anschließend fragt die Simulation die geforderten Details der GUI über die jeweilige Komponente ab, die diese Informationen zur Verfügung stellen. Im letzten Schritt gibt die Simulation die aktualisierten Details an die GUI wieder zurück und diese zeichnet anschließend nach einer Überprüfung der IDs (von Fahrzeugen, Ampelgruppen und Straßen/Kreuzungen) im XML-File die Objekte auf der Straßenkarte.  
 ![sequenzdiagramm1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sqeuencediagram_all_components.PNG)  
-                                          
-                                        Abb.3: Ablauf zwischen den Modulen
+               
+                                          Abb.3: Ablauf zwischen den Modulen
        
 # 8. Risiken  
   

@@ -102,7 +102,7 @@ Folgende Module laufen in einen Prozess:
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
   
 ## 5.3 Ebene 2 
-In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu sehen. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben.  
+In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu sehen. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben. Die roten Verbindungspfeile kennzeichnen, wie der Informationsfluss zwischen den einzelnen Packages erfolgt (welche Klasse bekommt Parameter etc. von einer anderen Klasse).
   
 # 7. Laufzeitsicht
 # 8. Risiken  

@@ -186,10 +186,10 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Class for loading the vehicle - configuration into an setting object defined in App.config  
   
-### 3.2.2  public class SimulationConfig  
+### 3.2.2 public class SimulationConfig  
     **Description:**  
-     Class for loading the general configuration into an setting object defined in App.config  
-
+      Class for loading the traffic control configuration into an setting object defined in App.config  
+  
 ### 3.2.3 class CrossingConfig  
    **Description:**  
      Class for loading the traffic control configuration into an setting object defined in App.config  
@@ -198,7 +198,23 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 ### 3.3.1 public class StopWatchWithOffset
    **Description:**  
      Helperclass for using a stopwatch with a defined offset  
- 
+  
+## 3.4 Base: Klasse Blocks  
+### 3.4.1 public abstract class Block : IComparable<Block>  
+   **Description:**  
+     Basic Element for the simulation and the GUI  
+  
+### 3.4.2  public enum BlockType  
+   **Description:**  
+     Enum for the two needed blocktypes: staticBlocks can't move or change their behavior, dynamic blocks do that  
+
+   **Parameters:**
+   * **StaticBlock:** block that cannot move
+   * **DynamicBlock:** block that can move
+  
+   **Return value:** 
+   * none 
+
 # 4.Komponente GUI  
 ## 4.1 Helper- Klasse Utils  
 ### 4.1.1 public static double GetDistanceSqr(Point point1, Point point2)  

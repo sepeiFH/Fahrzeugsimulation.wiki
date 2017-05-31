@@ -32,7 +32,9 @@ The library only consists of a Vehicle class, a VehicleType enumeration and a Gr
 ## Vehicle class  
 * Namespace: VehicleHandoverLibrary  
 * Properties:  
-  
+ 
+![aws4](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/aws4.PNG)
+
 ## VehicleType enum  
 Namespace: VehicleHandoverLibrary  
 Enum:  

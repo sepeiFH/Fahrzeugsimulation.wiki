@@ -16,17 +16,25 @@ https://www.dropbox.com/sh/mk5hqay2orn6vex/AADKabqOg_4dlwaI8GEKw3Pta?dl=0
     - AWSSDK.SQS (version: 3.3.2.2)
 * Your packages.config should now contain the following dependencies:  
 
-<?xml version="1.0" encoding="utf‐8"?>
-<packages>
-<package id="AWSSDK.Core" version="3.3.13.4" targetFramework="net452" />
-<package id="AWSSDK.SQS" version="3.3.2.2" targetFramework="net452" />
-<package id="Newtonsoft.Json" version="10.0.2" targetFramework="net452" />
-</packages>
+![aws1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/aws1.PNG)  
+ 
 * The example code below shows how to use the library.  
   
 # Example Code  
+  
 # Datamodel  
 The library only consists of a Vehicle class, a VehicleType enumeration and a Groups enumeration.  
-## Vehicle class
-Namespace: VehicleHandoverLibrary
-Properties:
+  
+## Vehicle class  
+* Namespace: VehicleHandoverLibrary  
+* Properties:  
+  
+## VehicleType enum  
+Namespace: VehicleHandoverLibrary  
+Enum:  
+     public enum VehicleType { CAR, TRUCK, BIKE };  
+  
+## Group enum  
+Namespace: VehicleHandoverLibrary  
+Enum:  
+    public enum Groups { GROUP01, GROUP02, GROUP03 }

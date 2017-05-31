@@ -37,18 +37,21 @@ Die folgenden Unterkapitel beschreiben das Umfeld dieser Simulation. Hier wird d
 Der Benutzer startet die Simulation und ist in der Lage diese mit Hilfe der Interkationsmöglichkeiten zu beeinflussen, wie z.B. die Ampelsteuerung parametrisieren, Pausieren der Simulation, Hindernissen ein-/ausschalten usw.  
   
 **Nachbarsimulation**  
-Diese ist ein Fremdsystem, das ein Ein-und Ausfahren der Fahrzeuge in einer andere Simulation bzw. in die eigenen mit Hilfe eines definierten Protokolls ermöglicht (siehe nächsten Abschnitt 3.3).  
+Diese ist ein Fremdsystem, das ein Ein-und Ausfahren der Fahrzeuge in einer andere Simulation bzw. in die eigene mit Hilfe eines definierten Protokolls ermöglicht (siehe nächsten Abschnitt 3.3). Das konkrete Fremdsystem in diesem Projekt sind die Straßenkarten der anderen Laborgruppen.
 
 Die restlichen Blöcke in der Abbildung werden in Kapitel 5 (Bausteinsicht) näher beschrieben. Grundsätzlich kommuniziert die Simulation mit den dargestellten Blöcken.
   
 ## 3.2 Technischer Kontext  
-
+![technischer kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/technicher%20Kontext.PNG)
 
 **MonoGame**
+MonoGame ist eine Open Source Immplementierung des Microsoft XNA 4 Frameworks mit dessen Hilfe die entwickelten Spiele auf viele Plattformen (Desktop PCs, Tablets,...) übertragen werden können. Das Framework kann sehr einfach in Visual Studio genutzt werden. Die GUI in diesem Projekt baut auf diesem Framework auf und ermöglich somit die Entwicklung der Straßenkarte und die Darstellung der Objekte.
   
 **Amazon Simple Queue Service (AWSSQS)**
-
-
+Amazon Simple Queue Service (SQS) ist ein vollständig verwalteter Nachrichtenwarteschlangen-Service für die Kommunikation zwischen verteilten Softwarekomponenten. SQS ermöglicht eine einfache und wirtschaftliche Entkopplung und Koordination der Komponenten einer Cloud-Anwendung. Dieser Service wurde für die Kommunikation zwischen der Verkehrssimulation und der Nachbarsimulation verwendet. Die genaue Schnittstellenbeschreibung ist im Dokument Vehicle-Handover-Library auf dieser Wiki zu finden.  
+  
+**File**
+Das Aufgabe des Files, das zur Kommunikation zwischen der GUI und der Verkehrssimuation dient, ist im Kapitel 5.2 Ebene 1 näher beschrieben, um an dieser Stelle keine doppelte Beschreibung anzugeben.
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  
@@ -75,7 +78,7 @@ Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detail
 
 
 ## 5.2 Ebene 1  
-Wie in Ebene 2 im obigen Architekturdiagramm ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, den Aufbau der Verkehrssimulation dar:  
+Wie in Ebene 1 im obigen Architekturdiagramm ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, den Aufbau der Verkehrssimulation dar:  
  
 Es werden vier Module verwendet:  
 **1) GUI**    

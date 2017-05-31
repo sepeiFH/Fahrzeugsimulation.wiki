@@ -157,11 +157,13 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 ## 3.1 Utilities: Klasse Utils  
 ### 3.1.1 public static double GetDistanceSqr(double x, double y, double x1, double y1)  
   **Description:**  
-     Get the distance squared between two points
+    Get the distance squared between two points
   
    **Parameters:**
-   * **point1:** point one  
-   * **point2:** point two
+   * **x:** first x point
+   * **y:** first y point
+   * **x1:** second x point
+   * **y1:** second y point  
 
    **Return value:** 
    * double: distance  
@@ -171,12 +173,14 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Get the distance between two points  
 
    **Parameters:**
-   * **point1:** point one  
-   * **point2:** point two
+   * **x:** first x point
+   * **y:** first y point
+   * **x1:** second x point
+   * **y1:** second y point  
 
    **Return value:** 
    * double: distance  
-  
+
 ## 3.2 Utilities: Klasse Config  
 ### 3.2.1 public class ConfigVehicle  
    **Description:**  
@@ -190,8 +194,11 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Class for loading the traffic control configuration into an setting object defined in App.config  
 
-
-
+## 3.3 Utilities: Klasse StopWatchWithOffset  
+### 3.3.1 public class StopWatchWithOffset
+   **Description:**  
+     Helperclass for using a stopwatch with a defined offset  
+ 
 # 4.Komponente GUI  
 ## 4.1 Helper- Klasse Utils  
 ### 4.1.1 public static double GetDistanceSqr(Point point1, Point point2)  

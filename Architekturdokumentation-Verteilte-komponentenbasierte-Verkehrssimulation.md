@@ -34,7 +34,7 @@ Die folgenden Unterkapitel beschreiben das Umfeld dieser Simulation. Hier wird d
 ![fachlicher kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/fachlicher_kontext.PNG)
 
 **Benutzer**  
-Der Benutzer startet die Simulation und ist in der Lage diese mit Hilfe der Interkationsmöglichkeiten zu beeinflussen, wie z.B. die Ampelsteuerung parametrisieren, Pausieren der Simulation, Hindernissen ein-/ausschalten usw.  
+Der Benutzer startet die Simulation und ist in der Lage diese mit Hilfe der Interaktionsmöglichkeiten zu beeinflussen, wie z.B. die Ampelsteuerung parametrisieren, Pausieren der Simulation, Hindernisse ein-/ausschalten usw.  
   
 **Nachbarsimulation**  
 Diese ist ein Fremdsystem, das ein Ein-und Ausfahren der Fahrzeuge in einer andere Simulation bzw. in die eigene mit Hilfe eines definierten Protokolls ermöglicht (siehe nächsten Abschnitt 3.3). Das konkrete Fremdsystem in diesem Projekt sind die Straßenkarten der anderen Laborgruppen.
@@ -70,7 +70,7 @@ Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponent
 
 Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
   
-Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detaillierter ausgearbeitet ist. In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (SQS-Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte bzw. in eine andere Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur diese Projekts (siehe Architekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt.
+Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detaillierter ausgearbeitet ist. In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (SQS-Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte bzw. in eine andere Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur dieses Projekts (siehe Architekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt.
 ![architektur v2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/ArchitekturV2.PNG)
                                                   
                                          Abb.2: Architektur V.2  
@@ -78,9 +78,8 @@ Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detail
 
 
 ## 5.2 Ebene 1  
-Wie in Ebene 1 im obigen Architekturdiagramm ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, den Aufbau der Verkehrssimulation dar:  
- 
-Es werden vier Module verwendet:  
+Wie in Ebene 1 in Abbildung 2 ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, die Architektur dieses Projekts dar. Dabei werden vier Module, mit jeweils folgenden Aufgaben, verwendet:  
+  
 **1) GUI**    
 * Stellt einen eigenen Prozess dar  
 * Anwendung wird grafisch dargestellt  

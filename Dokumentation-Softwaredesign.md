@@ -34,7 +34,7 @@ Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die
 ![Klassendiagramm Fahrzeug](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Vehicle.PNG)  
   
 ## 3.2 Ampelsteuerung (TrafficLight)  
-Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung (TrafficLightGroups) hier übernommen und diese anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumentation Implementierung im Kapitel Ampelsteuerung zu finden.
+Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung (TrafficLightGroups) hier übernommen und die notwendigen Parameter anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumentation Implementierung im Kapitel Ampelsteuerung zu finden.
 
 ![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
 
@@ -48,7 +48,7 @@ Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und 
 ![Base](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Base.png)
 
 ### 3.3.2 Utilities  
-In den folgenden Klassen sind diverse Konfigurationen enthalten, die für die Simulation notwendig sind. Hier ist z.B. der Takt (Star/Stop-Funktion), Abstandsfunktionen und Parameter für die Fahrzeuge definiert.  
+In den folgenden Klassen sind diverse Konfigurationen enthalten, die für die Simulation notwendig sind. Hier sind z.B. der Takt (Star/Stop-Funktion), Abstandsfunktionen und Parameter für die Fahrzeuge definiert.  
 
 ![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)  
 

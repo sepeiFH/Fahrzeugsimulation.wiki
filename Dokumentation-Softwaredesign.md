@@ -43,8 +43,8 @@ Die Verkehrssimulation ist, wie in der Architekturdokumentation beschrieben, ein
 Die Simulation beinhaltet folgende Teilkomponenten: 
   
 ### 3.3.1 Base  
-Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und Schnittstellen in der Dokumentation Implementierung genauer nachgelesen werden können.  
-
+Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und Schnittstellen in der Dokumentation Implementierung genauer nachgelesen werden können. Grundsätzlich sind in dieser Komponente alle Basisklassen mit den Eigenschaften der GUI-Elemente zu finden.  
+     
 ![Base](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Base.png)
 
 ### 3.3.2 Utilities  

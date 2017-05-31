@@ -23,13 +23,14 @@ Folgende Randbedingungen sind zusätzlich zu den Punkten aus Kapitel 2 (siehe Do
 ![Randbedingungen](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sh.PNG)
 
 ## 2.2 Organisatorische Randbedingungen  
-Für die Erstellung dieser Dokumentation gibt es keine konkrete Vorgabe, ob eine Wikiseite oder ein Worddokument verwendet werden soll, jedoch soll diese laufend versioniert werden (Historie) und das arc42-Template, soweit für dieses Projekt bezüglich der Kapitel zutreffend, verwenden. Ebenso gibt es keine Richtlinien bezüglich Tools für die Erstellung von Graphiken oder für die projektinterne Kommunikation.
+
+![rahmenbedingungen](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/rahmenbedingungen.PNG)
 
 # 3. Kontextabgrenzung  
-Die folgenden Unterkapitel beschreiben den Aufbau dieser Simulation. Die Softwarearchitektur ist so aufgebaut (abstrakt), dass diese prinzipiell weitere Module zulässt.  
+Die folgenden Unterkapitel beschreiben das Umfeld dieser Simulation. Hier wird die Frage beantwortet, wie der Benutzer mit der Simulation interagiert und mit welchen Fremdsystemen die Simulation selbst kommuniziert.
 
 ## 3.1 Fachlicher Kontext  
-Die Applikation verwendet eine Schnittstelle, um externe Fahrzeuge anderer Simulationen entgegennehmen zu können und zusätzlich die eigenen Fahrzeuge einer anderen Simulation bereitstellen zu können.  
+
 
 - Kommunikation mit anderen Domänen
   

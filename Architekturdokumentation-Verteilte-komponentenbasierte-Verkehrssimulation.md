@@ -6,7 +6,8 @@ Das Ziel dieses Projekts ist das Entwerfen, Implementieren und Dokumentieren ein
 
 ## **1.2 Qualitätsziele**  
 Die folgende Tabelle gibt einen kurzen Überblick über die Qualitätsziele dieses Projekts.
-![Qualitaetsziele](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/qualitaetsziele.PNG)
+
+![qualitatesziele](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/qualitaetsziele.PNG)
   
 ## 1.3 Stakeholder
 Folgende Mitglieder sind bei diesem Projekt involviert:

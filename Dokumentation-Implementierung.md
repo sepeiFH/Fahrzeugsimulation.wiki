@@ -183,22 +183,53 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 
 ## 3.2 Utilities: Klasse Config  
 ### 3.2.1 public class ConfigVehicle  
-   **Description:**  
-     Class for loading the vehicle - configuration into an setting object defined in App.config  
+     **Description:**  
+     Class for loading the traffic control configuration into an setting object defined in App.config 
   
 ### 3.2.2 public class SimulationConfig  
     **Description:**  
       Class for loading the traffic control configuration into an setting object defined in App.config  
   
 ### 3.2.3 class CrossingConfig  
-   **Description:**  
-     Class for loading the traffic control configuration into an setting object defined in App.config  
+    **Description:**  
+    Class for loading the traffic control configuration into an setting object defined in App.config 
 
 ## 3.3 Utilities: Klasse StopWatchWithOffset  
 ### 3.3.1 public class StopWatchWithOffset
    **Description:**  
      Helperclass for using a stopwatch with a defined offset  
   
+### 3.3.2 public void Start()  
+   **Description:**  
+     Method for starting the stopwatch  
+
+  **Parameters:**
+   * none
+  
+   **Return value:** 
+   * void  
+  
+### 3.3.3 public void Stop()  
+   **Description:**  
+     Method for stopping the stopwatch  
+
+  **Parameters:**
+   * none
+  
+   **Return value:** 
+   * void  
+  
+### 3.3.4 public TimeSpan ElapsedTimeSpan  
+   **Description:**  
+     Field which contains the elapsed timespan.  
+  
+   **Parameters:**
+   * none
+  
+   **Return value:** 
+   * Timespan: getter  
+   
+
 ## 3.4 Base: Klasse Blocks  
 ### 3.4.1 public abstract class Block : IComparable<Block>  
    **Description:**  

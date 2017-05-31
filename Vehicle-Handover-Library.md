@@ -22,7 +22,9 @@ https://www.dropbox.com/sh/mk5hqay2orn6vex/AADKabqOg_4dlwaI8GEKw3Pta?dl=0
   
 # Example Code  
   
-![aws2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/aws2.PNG)
+![aws2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/aws2.PNG)  
+![aws3](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/aws3.PNG)
+
 
 # Datamodel  
 The library only consists of a Vehicle class, a VehicleType enumeration and a Groups enumeration.  

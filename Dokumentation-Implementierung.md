@@ -154,7 +154,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * void  
  
 # 3. Komponente Simulation  
-## 3.1 Utilities- Klasse Utils  
+## 3.1 Utilities: Klasse Utils  
 ### 3.1.1 public static double GetDistanceSqr(double x, double y, double x1, double y1)  
   **Description:**  
      Get the distance squared between two points
@@ -166,7 +166,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * double: distance  
   
-### 3.1.2 public static double GetDistance(Point point1, Point point2)  
+### 3.1.2 public static double GetDistance(double x, double y, double x1, double y1)
   **Description:**  
     Get the distance between two points  
 
@@ -176,6 +176,21 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 
    **Return value:** 
    * double: distance  
+  
+## 3.2 Utilities: Klasse Config  
+### 3.2.1 public class ConfigVehicle  
+   **Description:**  
+     Class for loading the vehicle - configuration into an setting object defined in App.config  
+  
+### 3.2.2  public class SimulationConfig  
+    **Description:**  
+     Class for loading the general configuration into an setting object defined in App.config  
+
+### 3.2.3 class CrossingConfig  
+   **Description:**  
+     Class for loading the traffic control configuration into an setting object defined in App.config  
+
+
 
 # 4.Komponente GUI  
 ## 4.1 Helper- Klasse Utils  

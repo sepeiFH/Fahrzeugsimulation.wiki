@@ -51,7 +51,7 @@ MonoGame ist eine Open Source Immplementierung des Microsoft XNA 4 Frameworks mi
 Amazon Simple Queue Service (SQS) ist ein vollständig verwalteter Nachrichtenwarteschlangen-Service für die Kommunikation zwischen verteilten Softwarekomponenten. SQS ermöglicht eine einfache und wirtschaftliche Entkopplung und Koordination der Komponenten einer Cloud-Anwendung. Dieser Service wurde für die Kommunikation zwischen der Verkehrssimulation und der Nachbarsimulation verwendet. Die genaue Schnittstellenbeschreibung ist im Dokument Vehicle-Handover-Library auf dieser Wiki zu finden.  
   
 **File**  
-Das Aufgabe des Files, das zur Kommunikation zwischen der GUI und der Verkehrssimuation dient, ist im Kapitel 5.2 Ebene 1 näher beschrieben, um an dieser Stelle keine doppelte Beschreibung anzugeben.
+Die Aufgabe des Files, das zur Kommunikation zwischen der GUI und der Verkehrssimuation dient, ist im Kapitel 5.2 Ebene 1 näher beschrieben, um an dieser Stelle keine doppelte Beschreibung anzugeben.
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  

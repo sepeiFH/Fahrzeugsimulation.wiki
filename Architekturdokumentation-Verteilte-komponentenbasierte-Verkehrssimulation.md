@@ -16,7 +16,7 @@ Folgende Mitglieder sind bei diesem Projekt involviert:
 # 2 Randbedingungen
 Folgende Randbedingungen sind zusätzlich zu den Punkten aus Kapitel 2 (siehe Dokumentation Softwaredesign) einzuhalten:  
 * Eingebundene Softwaremodule- bzw. komponenten  
-* Verwendete Frameworks (MonoGame Framework)
+* Eingebundene Frameworks  
 
 ## 2.1 Technische Randbedingungen  
   

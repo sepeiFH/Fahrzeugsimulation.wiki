@@ -44,20 +44,20 @@ Die restlichen Blöcke in der Abbildung werden in Kapitel 5 (Bausteinsicht) näh
 ## 3.2 Technischer Kontext  
 ![technischer kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/technicher%20Kontext.PNG)
 
-**MonoGame**
+**MonoGame**  
 MonoGame ist eine Open Source Immplementierung des Microsoft XNA 4 Frameworks mit dessen Hilfe die entwickelten Spiele auf viele Plattformen (Desktop PCs, Tablets,...) übertragen werden können. Das Framework kann sehr einfach in Visual Studio genutzt werden. Die GUI in diesem Projekt baut auf diesem Framework auf und ermöglich somit die Entwicklung der Straßenkarte und die Darstellung der Objekte.
   
-**Amazon Simple Queue Service (AWSSQS)**
+**Amazon Simple Queue Service (AWSSQS)**  
 Amazon Simple Queue Service (SQS) ist ein vollständig verwalteter Nachrichtenwarteschlangen-Service für die Kommunikation zwischen verteilten Softwarekomponenten. SQS ermöglicht eine einfache und wirtschaftliche Entkopplung und Koordination der Komponenten einer Cloud-Anwendung. Dieser Service wurde für die Kommunikation zwischen der Verkehrssimulation und der Nachbarsimulation verwendet. Die genaue Schnittstellenbeschreibung ist im Dokument Vehicle-Handover-Library auf dieser Wiki zu finden.  
   
-**File**
+**File**  
 Das Aufgabe des Files, das zur Kommunikation zwischen der GUI und der Verkehrssimuation dient, ist im Kapitel 5.2 Ebene 1 näher beschrieben, um an dieser Stelle keine doppelte Beschreibung anzugeben.
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  
 * Das Projekt soll aus mehreren Komponenten bestehen, die u.A. eine unabhängige Entwicklung im Team ermöglichen soll  
 * Die Architektur muss einen hohen Grad an Abstraktion besitzen, damit in weitere Folge Änderungen/Erweiterungen ohne hohen Aufwand realisiert werden können. Dabei wurde die Architektur, wie in Kapitel 5 ersichtlich, in eigene Komponenten zerlegt, die miteinander über Schnittstellen kommunizieren.
-* Für die Simulation/GUI wird MonoGame des Microsoft XNA 4.x Frameworks verwendet, um einfache Cross-Plattform Games entwickeln zu können; dadurch wird auch eine komfortable und einfache Konfiguration der Simulationsparameter aus Punkt 1.2 Qualitätsziele gewährleistet
+* Für die Simulation/GUI wird MonoGame des Microsoft XNA 4.x Frameworks verwendet, um einfache Cross-Plattform Games entwickeln zu können (siehe Kapitel 3.2); dadurch wird auch eine komfortable und einfache Konfiguration der Simulationsparameter aus Punkt 1.2 Qualitätsziele gewährleistet
 
 
 # 5. Bausteinsicht  

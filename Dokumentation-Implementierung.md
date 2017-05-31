@@ -187,12 +187,12 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      Class for loading the vehicle - configuration into an setting object defined in App.config  
 
 ### 3.2.2 public class SimulationConfig  
-    **Description:**
-      Class for loading the general configuration into an setting object defined in App.config  
+   **Description:**
+     Class for loading the general configuration into an setting object defined in App.config  
   
 ### 3.2.3 class CrossingConfig  
-   **Description:**
-    Class for loading the traffic control configuration into an setting object defined in App.config  
+   **Description:**  
+     Class for loading the traffic control configuration into an setting object defined in App.config  
 
 ## 3.3 Utilities: Klasse StopWatchWithOffset  
 ### 3.3.1 public class StopWatchWithOffset
@@ -234,7 +234,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Basic Element for the simulation and the GUI  
   
-### 3.4.2  public enum BlockType  
+### 3.4.2 public enum BlockType  
    **Description:**  
      Enum for the two needed blocktypes: staticBlocks can't move or change their behavior, dynamic blocks do that  
 
@@ -251,20 +251,20 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      and usage for the GUI.  
 
 ## 3.5 Base: Klasse DynamicBlock  
-### 3.5.1   public abstract class DynamicBlock : Block  
+### 3.5.1 public abstract class DynamicBlock : Block  
    **Description:**  
      Basic Class for most of the dynamic blocks, it defines the minimal Fields which every dynamic block needs  
   
 ## 3.6 Base: Klasse RoadSign
-### 3.6.1   public class RoadSign : BlockObject  
+### 3.6.1 public class RoadSign : BlockObject  
    **Description:**  
      Basic Class for all roadsigns.  
  
-### 3.6.2   public class TrafficLight : RoadSign  
+### 3.6.2 public class TrafficLight : RoadSign  
    **Description:**  
      Implementation of the RoadSign class for the traffic light objects of the simulation and GUI.  
  
-### 3.6.3   public enum LightStatus  
+### 3.6.3 public enum LightStatus  
    **Description:**  
      Enum for the different light states. enum numbers equals the GID of the GUI-block  
   
@@ -278,7 +278,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * int  
   
-### 3.6.4  private void changeState()  
+### 3.6.4 private void changeState()  
    **Description:**  
      MEthod to change the traffic lights state while the traffic control is not available and simulation is in emergency 
      traffic-control-mode.  
@@ -294,7 +294,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Like Crossing Element and adds Coordinates and set Type to staticBlock  
   
-### 3.7.2   public enum StreetDirection  
+### 3.7.2 public enum StreetDirection  
    **Description:**  
      Enum for the directions in which a street block leads  
   
@@ -308,7 +308,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * int  
   
-### 3.7.3   public enum CrossingDirection  
+### 3.7.3 public enum CrossingDirection  
    **Description:**  
      Enum for the possible Directions in which a crossing element leads  
   
@@ -322,7 +322,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * int  
 
 ## 3.8 Base: Klasse Vehicle  
-### 3.8.1    public enum VehicleList  
+### 3.8.1 public enum VehicleList  
    **Description:**  
      Enum for the possible vehicle types, values equals the GID of the values  
   
@@ -335,6 +335,127 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 
    **Return value:** 
    * int  
+
+## 3.9 WCFInterface: Klasse SimulatorService  
+
+## 3.10 Simulator  
+### 3.10.1 private class Coordiantes
+   **Description:**  
+     helper class for the simulation logic to handle X and Y coordinates and rotation in one class  
+  
+### 3.10.2 private class Coordiantes
+   **Description:**  
+     Init Method for the Simulator, in here, there are the initial instantiations of some fields and first creation  
+     of the map  
+  
+### 3.10.3 private static void VehicleReceiver_ReceiveEventHandler(object sender, VehicleEventArgs e)  
+   **Description:**  
+     Event handler for the external vehicle receiving.  
+  
+   **Parameters:**
+   * **sender:** Object Sender  
+   * **e:**      VehicleEventArgs
+  
+   **Return value:** 
+   * void  
+
+### 3.10.4 public void initSpawningList()  
+   **Description:**  
+     Method to initialize the list of spawning points by checking the streetblocks which leads into the map and are on the 
+     border of the map.
+  
+   **Parameters:**
+   * none  
+  
+   **Return value:** 
+   * void  
+  
+### 3.10.5 private void initStreetMap()  
+   **Description:**  
+     Method to initialize the list of spawning points by checking the streetblocks which leads into the map and are on the 
+     border of the map.
+  
+   **Parameters:**
+   * none 
+  
+   **Return value:** 
+   * void  
+
+### 3.10.6 private void TickLogic()  
+   **Description:**  
+     Method contains the main loop of the simulation in which the simulation logic includig the call of the block updates 
+     run.  
+
+   **Parameters:**
+   * none 
+  
+   **Return value:** 
+   * void    
+
+### 3.10.7 private void spawnVehicle(List<int> spawningList) 
+   **Description:**  
+     Method to choose a vehicle out of the vehicles to spawn and remove the spawned vehicle from the spawning list.  
+
+   **Parameters:**
+   * **spawningList:** List of integer which contains the GID of the vehicles to spawn  
+
+   **Return value:** 
+   * void  
+
+### 3.10.8  private void setVehicle(int tempGID)  
+   **Description:**  
+     Method to initialize the list of spawning points by checking the streetblocks which leads into the map and are on the 
+     border of the map.
+  
+   **Parameters:**
+   * **tempGID:**  GID of the vehicle to spawn  
+
+   **Return value:** 
+   * void  
+
+### 3.10.9  public List<List<StreetBlock>> getMapInfo(double vehicleX, double vehicleY, double rotation, Dictionary<VehicleMovementAgent.side, int> directionDistances, ref int actPosInMapListX, ref int actPosInMapListY, ref int actoffsetX, ref int actoffsetY)  
+  
+   **Description:**  
+     Method to create the map in the sight of the vehicle in the vehicle-given view-range  
+
+   **Parameters:**
+   * **vehicleX:**              actual X coordinates of the vehicle 
+   * **vehicleY:**              actual Y coordinates of the vehicle   
+   * **directionDistances:**    actual rotation of the vehicle 
+   * **actPosInMapListX:**      GID of the vehicle to spawn 
+   * **actPosInMapListY:**      GID of the vehicle to spawn 
+   * **actoffsetX:**            GID of the vehicle to spawn 
+   * **actoffsetY:**            GID of the vehicle to spawn 
+ 
+   **Return value:** 
+   * List:                      List<StreetBlock>  
+
+### 3.10.10   private StreetBlock addStreetBlock(int GID, int posX, int posY)  
+   **Description:**  
+     Method to add a street or crossing block of the given GID (param 1) to the given position (param 2 and 3)
+  
+   **Parameters:**
+   * **GID:**                   GID of the block to set 
+   * **posX:**                  x position to set the block  
+   * **posY:**                  y position to set the bloc 
+
+   **Return value:** 
+   * StreetBlock  
+
+### 3.10.11  public List<List<DynamicBlock>> getDynamicInfo(double vehicleX, double vehicleY, double rotation, Dictionary<VehicleMovementAgent.side, int> directionDistances)  
+  
+   **Description:**  
+     Method to get the dynamic blocks  
+ 
+   **Parameters:**
+   * **vehicleX:**              actual X coordinates of the vehicle  
+   * **vehicleY:**              actual Y coordinates of the vehicle  
+   * **rotation:**              Gactual rotation of the vehicle  
+   * **directionDistances:**    Dictionary which contains the distances for the viewing range 
+
+   **Return value:** 
+   * StreetBlock  
+
 
 # 4.Komponente GUI  
 ## 4.1 Helper- Klasse Utils  

@@ -31,14 +31,24 @@ Die folgenden Unterkapitel beschreiben das Umfeld dieser Simulation. Hier wird d
 
 ## 3.1 Fachlicher Kontext  
 
+![fachlicher kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/fachlicher_kontext.PNG)
 
-- Kommunikation mit anderen Domänen
+**Benutzer**  
+Der Benutzer startet die Simulation und ist in der Lage diese mit Hilfe der Interkationsmöglichkeiten zu beeinflussen, wie z.B. die Ampelsteuerung parametrisieren, Pausieren der Simulation, Hindernissen ein-/ausschalten usw.  
   
-## 3.2 Technischer Kontext
-Technologiebeschreibung, keine Implementierungsdetails
+**Nachbarsimulation**  
+Diese ist ein Fremdsystem, das ein Ein-und Ausfahren der Fahrzeuge in einer andere Simulation bzw. in die eigenen mit Hilfe eines definierten Protokolls ermöglicht (siehe nächsten Abschnitt 3.3).  
 
-## 3.2 Externe Schnittstellen
-Die Applikation verwendet ein Protokoll, damit eine Kommunikation mit anderen Simulationen (siehe Doku Softwaredesign) möglich ist. 
+Die restlichen Blöcke in der Abbildung werden in Kapitel 5 (Bausteinsicht) näher beschrieben. Grundsätzlich kommuniziert die Simulation mit den dargestellten Blöcken.
+  
+## 3.2 Technischer Kontext  
+
+
+**MonoGame**
+  
+**Amazon Simple Queue Service (AWSSQS)**
+
+
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  

@@ -156,7 +156,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 # 3. Komponente Simulation  
 ## 3.1 Utilities: Klasse Utils  
 ### 3.1.1 public static double GetDistanceSqr(double x, double y, double x1, double y1)  
-  **Description:**  
+ **Description:**   
     Get the distance squared between two points
   
    **Parameters:**

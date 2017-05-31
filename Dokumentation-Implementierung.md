@@ -229,7 +229,6 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * Timespan: getter  
    
-
 ## 3.4 Base: Klasse Blocks  
 ### 3.4.1 public abstract class Block : IComparable<Block>  
    **Description:**  
@@ -244,7 +243,98 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * **DynamicBlock:** block that can move
   
    **Return value:** 
-   * none 
+   * int  
+
+### 3.4.3 public abstract class BlockObject : DynamicBlock  
+   **Description:**  
+     Basic Class for most of the dynamic blocks, it adds the TmxObject to the dynamic block. This enables the transmission  
+     and usage for the GUI.  
+
+## 3.5 Base: Klasse DynamicBlock  
+### 3.5.1   public abstract class DynamicBlock : Block  
+   **Description:**  
+     Basic Class for most of the dynamic blocks, it defines the minimal Fields which every dynamic block needs  
+  
+## 3.6 Base: Klasse RoadSign
+### 3.6.1   public class RoadSign : BlockObject  
+   **Description:**  
+     Basic Class for all roadsigns.  
+ 
+### 3.6.2   public class TrafficLight : RoadSign  
+   **Description:**  
+     Implementation of the RoadSign class for the traffic light objects of the simulation and GUI.  
+ 
+### 3.6.3   public enum LightStatus  
+   **Description:**  
+     Enum for the different light states. enum numbers equals the GID of the GUI-block  
+  
+   **Parameters:**
+   * **Red:** 12
+   * **Yellow:** 13
+   * **Green:** 14
+   * **YellowRed:** 15  
+   * **Off:** 16  
+
+   **Return value:** 
+   * int  
+  
+### 3.6.4  private void changeState()  
+   **Description:**  
+     MEthod to change the traffic lights state while the traffic control is not available and simulation is in emergency 
+     traffic-control-mode.  
+
+   **Parameters:**
+   * none  
+
+   **Return value:** 
+   * void  
+
+## 3.7 Base: Klasse StreetBlock
+### 3.7.1   public class CrossingBlock : CrossingElement  
+   **Description:**  
+     Like Crossing Element and adds Coordinates and set Type to staticBlock  
+  
+### 3.7.2   public enum StreetDirection  
+   **Description:**  
+     Enum for the directions in which a street block leads  
+  
+   **Parameters:**
+   * **RightToLeft:** 3
+   * **LeftToRight:** 4
+   * **TopToBottom:** 5
+   * **BottomToTop:** 6  
+   * **Crossing:** 7  
+
+   **Return value:** 
+   * int  
+  
+### 3.7.3   public enum CrossingDirection  
+   **Description:**  
+     Enum for the possible Directions in which a crossing element leads  
+  
+   **Parameters:**
+   * **Left:**     left diretion
+   * **Right:**    right diretion
+   * **Straight:** straight diretion
+   * **None:**     no diretion
+  
+   **Return value:** 
+   * int  
+
+## 3.8 Base: Klasse Vehicle  
+### 3.8.1    public enum VehicleList  
+   **Description:**  
+     Enum for the possible vehicle types, values equals the GID of the values  
+  
+   **Parameters:**
+   * **Car1:** 1004
+   * **Car2:** 1001
+   * **Truck1:** 1000
+   * **Truck2:** 1002  
+   * **Motorcycle:** 1003  
+
+   **Return value:** 
+   * int  
 
 # 4.Komponente GUI  
 ## 4.1 Helper- Klasse Utils  

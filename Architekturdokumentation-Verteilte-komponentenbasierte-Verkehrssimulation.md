@@ -45,13 +45,13 @@ Die restlichen Blöcke in der Abbildung werden in Kapitel 5 (Bausteinsicht) näh
 ![technischer kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/technicher%20Kontext.PNG)
 
 **MonoGame**  
-MonoGame ist eine Open Source Immplementierung des Microsoft XNA 4 Frameworks mit dessen Hilfe die entwickelten Spiele auf viele Plattformen (Desktop PCs, Tablets,...) übertragen werden können. Das Framework kann sehr einfach in Visual Studio genutzt werden. Die GUI in diesem Projekt baut auf diesem Framework auf und ermöglich somit die Entwicklung der Straßenkarte und die Darstellung der Objekte.
+MonoGame ist eine Open Source Immplementierung des Microsoft XNA 4 Frameworks mit dessen Hilfe die entwickelten Spiele auf viele Plattformen (Desktop PCs, Tablets,...) übertragen werden können. Das Framework kann sehr einfach in Visual Studio bzwm mit C# genutzt werden. Die GUI in diesem Projekt nutzt dieses Framework, um die erstellte Straßenkarte und die Objekte darstellen zu können.
   
 **Amazon Simple Queue Service (AWSSQS)**  
 Amazon Simple Queue Service (SQS) ist ein vollständig verwalteter Nachrichtenwarteschlangen-Service für die Kommunikation zwischen verteilten Softwarekomponenten. SQS ermöglicht eine einfache und wirtschaftliche Entkopplung und Koordination der Komponenten einer Cloud-Anwendung. Dieser Service wurde für die Kommunikation zwischen der Verkehrssimulation und der Nachbarsimulation verwendet. Die genaue Schnittstellenbeschreibung ist im Dokument Vehicle-Handover-Library auf dieser Wiki zu finden.  
   
 **File**  
-Die Aufgabe des Files, das zur Kommunikation zwischen der GUI und der Verkehrssimuation dient, ist im Kapitel 5.2 Ebene 1 näher beschrieben, um an dieser Stelle keine doppelte Beschreibung anzugeben.
+Die Aufgabe des Files, das zur Kommunikation zwischen der GUI und der Verkehrssimuation dient, ist im Kapitel 5.2 Ebene 1 näher beschrieben, um an dieser Stelle keine doppelte Beschreibung anzugeben. Grundsätzlich befinden sich im File die IDs diverser Straßenstücke, Kreuzungen, Ampeln und Fahrzeuge. Die Erstellung der Straßenkarte sowie die Definition der einzelnen IDs erfolgt mit Hilfe des Tools Tiled, das die ganze Karte in einem .tmx bzw. XML-File sichern lässt. Anschließen können mit MonoGame die IDs im XML-File in Visual Studio verwendet werden, um in der Simulation das Verhalten der Fahrzeuge und Ampeln regeln zu können.
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  

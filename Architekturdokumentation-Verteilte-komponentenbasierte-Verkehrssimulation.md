@@ -50,8 +50,11 @@ MonoGame ist eine Open Source Immplementierung des Microsoft XNA 4 Frameworks mi
 **Amazon Simple Queue Service (AWSSQS)**  
 Amazon Simple Queue Service (SQS) ist ein vollständig verwalteter Nachrichtenwarteschlangen-Service für die Kommunikation zwischen verteilten Softwarekomponenten. SQS ermöglicht eine einfache und wirtschaftliche Entkopplung und Koordination der Komponenten einer Cloud-Anwendung. Dieser Service wurde für die Kommunikation zwischen der Verkehrssimulation und der Nachbarsimulation verwendet. Die genaue Schnittstellenbeschreibung ist im Dokument Vehicle-Handover-Library auf dieser Wiki zu finden.  
   
-**File**  
-Die Aufgabe des Files, das zur Kommunikation zwischen der GUI und der Verkehrssimuation dient, ist im Kapitel 5.2 Ebene 1 näher beschrieben, um an dieser Stelle keine doppelte Beschreibung anzugeben. Grundsätzlich befinden sich im File die IDs diverser Straßenstücke, Kreuzungen, Ampeln und Fahrzeuge. Die Erstellung der Straßenkarte sowie die Definition der einzelnen IDs erfolgt mit Hilfe des Tools Tiled, das die ganze Karte in einem .tmx bzw. XML-File sichern lässt. Anschließen können mit MonoGame die IDs im XML-File in Visual Studio verwendet werden, um in der Simulation das Verhalten der Fahrzeuge und Ampeln regeln zu können.
+**XML-File**  
+Die XML-File dient zur Kommunikation zwischen der GUI und der Verkehrssimuation. Grundsätzlich befinden sich im File die IDs diverser Straßenstücke, Kreuzungen, Ampeln und Fahrzeuge. Die Erstellung der Straßenkarte sowie die Definition der einzelnen IDs erfolgt mit Hilfe des Tools Tiled, das die ganze Karte in einem .tmx bzw. XML-File sichern lässt. Anschließen können mit MonoGame die IDs im XML-File in Visual Studio verwendet werden, um in der Simulation das Verhalten der Fahrzeuge und Ampeln regeln zu können.  
+Folgende Abbildung zeigt die Oberfläche von Tiled:  
+
+![straßenkarte](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/tiled.PNG)
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  

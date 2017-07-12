@@ -140,6 +140,4 @@ der aktuelle Lichstatus einer Ampelgruppe pro Kreuzung oder die verschiedenen Fa
                
                                           Abb.5: Ablauf zwischen den Modulen
        
-# 8. Risiken  
-  
   

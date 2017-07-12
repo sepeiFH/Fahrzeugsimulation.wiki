@@ -586,8 +586,8 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      Method to calculate the distance between the actual vehicle and a given dynamic block  
   
    **Parameters:**  
-   * **vehicle:**               actual vehicle to which the vehicle agent belongs 
-   * **block:**                the dynamic object for which d´the distance should be calculated  
+   * **vehicle:**               actual vehicle to which the vehicle agent belongs
+   * **block:**                 the dynamic object for which d´the distance should be calculated
   
    **Return value:** 
    * double   
@@ -598,10 +598,10 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      
    **Parameters:**  
     * **distance:**             distance between an object and the given vehicle
-    * **vehicle:**              actual vehicle to which the vehicle agent belongs 
+    * **vehicle:**              actual vehicle to which the vehicle agent belongs
   
    **Return value:**  
-   * bool  
+   * bool
 
 ### 5.1.5   private bool isBlockInReactionSpan(double distance, Vehicle ownVehicle, Vehicle otherVehicle)  
    **Description:**  
@@ -641,7 +641,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to calculate the new velocity of the vehicle within the map. Belongs to actual acceleration or deceleration  
        
    **Parameters:**
-    * none  
+    * none
      
    **Return value:** 
    * void  
@@ -664,7 +664,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to initialize the distances around the vehicle in which the driver should see street blocks.  
          
    **Parameters:**
-    * none  
+    * none
                    
    **Return value:** 
    * void 
@@ -674,7 +674,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to load the list of dynamic objects.  
           
    **Parameters:**
-    * none  
+    * none
                   
    **Return value:** 
    * List:             DynamicBlock  
@@ -684,7 +684,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to load the street map.  
           
    **Parameters:**
-    * none  
+    * none
                   
    **Return value:** 
    * List:             StreetBlock  

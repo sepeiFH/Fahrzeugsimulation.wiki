@@ -641,7 +641,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to calculate the new velocity of the vehicle within the map. Belongs to actual acceleration or deceleration  
        
    **Parameters:**
-    * none 
+    * none  
      
    **Return value:** 
    * void  
@@ -665,7 +665,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
          
    **Parameters:**
     * none  
-                 
+                   
    **Return value:** 
    * void 
 
@@ -674,8 +674,8 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to load the list of dynamic objects.  
           
    **Parameters:**
-    * none 
-                 
+    * none  
+                  
    **Return value:** 
    * List:             DynamicBlock  
   
@@ -684,8 +684,8 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to load the street map.  
           
    **Parameters:**
-    * none 
-                 
+    * none  
+                  
    **Return value:** 
    * List:             StreetBlock  
 

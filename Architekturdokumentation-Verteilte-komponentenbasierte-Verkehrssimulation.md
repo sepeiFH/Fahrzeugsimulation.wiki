@@ -27,22 +27,24 @@ Folgende Randbedingungen sind zusätzlich zu den Punkten aus Kapitel 2 (siehe Do
 ![rahmenbedingungen](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/rahmenbedingungen.PNG)
 
 # 3. Kontextabgrenzung  
-Die folgenden Unterkapitel beschreiben das Umfeld dieser Simulation. Hier wird die Frage beantwortet, wie der Benutzer mit der Simulation interagiert und mit welchen Fremdsystemen die Simulation selbst kommuniziert.
+Die folgenden Unterkapitel beschreiben das Umfeld dieser Simulation. Hier wird die Frage beantwortet, wie der Benutzer mit der Simulation interagiert und mit welchen Fremdsystemen die Simulation kommuniziert.
 
 ## 3.1 Fachlicher Kontext  
 
 ![fachlicher kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/fachlicher_kontext.PNG)
+                                               Abb.1: Kontextabgrenzung  
 
 **Benutzer**  
 Der Benutzer startet die Simulation und ist in der Lage diese mit Hilfe der Interaktionsmöglichkeiten zu beeinflussen, wie z.B. die Ampelsteuerung parametrisieren, Pausieren der Simulation, Hindernisse ein-/ausschalten usw.  
   
 **Nachbarsimulation**  
-Diese ist ein Fremdsystem, das ein Ein-und Ausfahren der Fahrzeuge in einer andere Simulation bzw. in die eigene mit Hilfe eines definierten Protokolls ermöglicht (siehe nächsten Abschnitt 3.3). Das konkrete Fremdsystem in diesem Projekt sind die Straßenkarten der anderen Laborgruppen.
+Diese ist ein Fremdsystem, das ein Ein-und Ausfahren der Fahrzeuge in einer andere Simulation bzw. in die eigene mit Hilfe eines definierten Protokolls ermöglicht (siehe Abschnitt 3.2 Technischer Kontext). Das konkrete Fremdsystem in diesem Projekt sind die Straßenkarten der anderen Laborgruppen.
 
-Die restlichen Blöcke in der Abbildung werden in Kapitel 5 (Bausteinsicht) näher beschrieben. Grundsätzlich kommuniziert die Simulation mit den dargestellten Blöcken.
+Die restlichen Blöcke in Abbildung 1 werden in Kapitel 5 (Bausteinsicht) näher beschrieben. Grundsätzlich kommuniziert die Simulation mit den dargestellten Blöcken.
   
 ## 3.2 Technischer Kontext  
 ![technischer kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/technicher%20Kontext.PNG)
+                          Abb.2: Technischer Kontext: Darstellung der verwendeten Frameworks und Schnittstellen  
 
 **MonoGame**  
 MonoGame ist eine Open Source Immplementierung des Microsoft XNA 4 Frameworks mit dessen Hilfe die entwickelten Spiele auf viele Plattformen (Desktop PCs, Tablets,...) übertragen werden können. Das Framework kann sehr einfach in Visual Studio bzwm mit C# genutzt werden. Die GUI in diesem Projekt nutzt dieses Framework, um die erstellte Straßenkarte und die Objekte darstellen zu können.
@@ -55,6 +57,7 @@ Die XML-File dient zur Kommunikation zwischen der GUI und der Verkehrssimuation.
 Folgende Abbildung zeigt die Oberfläche von Tiled:  
 
 ![straßenkarte](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/tiled.PNG)
+                                    Abb.3: Screenshot der Benutzeroberfläche von Tiled  
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  
@@ -69,15 +72,14 @@ Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponent
   
 ![architekturV1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/architekturV1.PNG)  
                                              
-                                         Abb.1: Architektur V.1  
+                                         Abb.4: Architektur V.1 der Verkehrssimulation  
 
-Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/Executables dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
+Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/.exe dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
   
 Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detaillierter ausgearbeitet ist. In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (SQS-Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte bzw. in eine andere Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur dieses Projekts (siehe Architekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt.
 ![architektur v2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/ArchitekturV2.PNG)
                                                   
-                                         Abb.2: Architektur V.2  
-
+                                       Abb.4: Architektur V.2 der Verkehrssimulation  
 
 
 ## 5.2 Ebene 1  
@@ -118,7 +120,7 @@ Folgende Module laufen in einen Prozess:
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
 
 **Nachbarsimulation:**  
-Diese Komponente
+Siehe Abschnitt 3.1 Fachlicher Kontext bzw. Dokument für detaillierte Erklärung
   
 An dieser Stelle sie erwähnt, dass die Implementierungsdetails der erwähnten Module jeweils in den Dokumentationen Software Design und Implementierung zu finden sind.  
 

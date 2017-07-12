@@ -120,7 +120,7 @@ Folgende Module laufen in einen Prozess:
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
 
 **Nachbarsimulation:**  
-Siehe Abschnitt 3.1 Fachlicher Kontext bzw. Dokument für detaillierte Erklärung
+Siehe Abschnitt 3.1 Fachlicher Kontext bzw. Dokumentation Vehicle for Handover Library für eine detailliertere Beschreibung.
   
 An dieser Stelle sie erwähnt, dass die Implementierungsdetails der erwähnten Module jeweils in den Dokumentationen Software Design und Implementierung zu finden sind.  
 

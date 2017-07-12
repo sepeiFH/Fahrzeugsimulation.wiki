@@ -564,7 +564,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * void  
 
 ### 5.1.2  public virtual void moveVehicle(Vehicle vehicle, List<List<StreetBlock>> vehiclesStreetMap, List<DynamicBlock> dynamicList, int actPosInMapListX, int actPosInMapListY, int actOffsetX, int actOffsetY)  
-   **Description:**  
+    **Description:**  
      Method contains the loading of the streetmap and the dynamicObject List  
       
    **Parameters:**
@@ -578,7 +578,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     * **dynamicList:**           value which contains the difference between y-value of vehicle and y-value of the actual 
                                  block   
 
-    **Return value:** 
+    **Return value:**  
     * void  
       
 ### 5.1.3  private double calcDistanceForSameDir(Vehicle vehicle, DynamicBlock block)  
@@ -600,7 +600,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     * **distance:**             distance between an object and the given vehicle   
     * **vehicle:**              actual vehicle to which the vehicle agent belongs 
   
-   **Return value:** 
+   **Return value:**  
    * bool  
 
 ### 5.1.5   private bool isBlockInReactionSpan(double distance, Vehicle ownVehicle, Vehicle otherVehicle)  

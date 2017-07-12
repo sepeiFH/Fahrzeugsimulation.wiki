@@ -116,6 +116,9 @@ Folgende Module laufen in einen Prozess:
   
 **Konfigurationsdatei:**  
 In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs von Kreuzungen und Straßenstücken sowie Maße der Karte, zu finden.
+
+**Nachbarsimulation:**  
+Diese Komponente
   
 An dieser Stelle sie erwähnt, dass die Implementierungsdetails der erwähnten Module jeweils in den Dokumentationen Software Design und Implementierung zu finden sind.  
 

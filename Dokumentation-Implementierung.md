@@ -585,7 +585,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Method to calculate the distance between the actual vehicle and a given dynamic block  
   
-   **Parameters:**  
+   **Parameters:**
    * **vehicle:**               actual vehicle to which the vehicle agent belongs
    * **block:**                 the dynamic object for which d´the distance should be calculated
   
@@ -596,9 +596,9 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Method to calculate if a given vehicle can react within the given distance  
      
-   **Parameters:**  
-    * **distance:**             distance between an object and the given vehicle
-    * **vehicle:**              actual vehicle to which the vehicle agent belongs
+   **Parameters:**
+   * **distance:**             distance between an object and the given vehicle
+   * **vehicle:**              actual vehicle to which the vehicle agent belongs
   
    **Return value:**  
    * bool
@@ -607,10 +607,10 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Method to calculate if a given vehicle can react on another vehicle with the given distance 
      
-   **Parameters:**  
-    * **distance:**             distance between an object and the given vehicle   
-    * **ownVehicle:**           actual vehicle to which the vehicle agent belongs  
-    * **otherVehicle:**         the other vehicle  
+   **Parameters:**
+   * **distance:**             distance between an object and the given vehicle   
+   * **ownVehicle:**           actual vehicle to which the vehicle agent belongs  
+   * **otherVehicle:**         the other vehicle  
       
    **Return value:**  
    * bool  
@@ -620,8 +620,8 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      Method to check if a dynamic block is in front of the vehicle  
       
    **Parameters:**
-    * **vehicle:**             actual vehicle to which the vehicle agent belongs  
-    * **dynamicBlock:**        dynamic block which should be checked
+   * **vehicle:**             actual vehicle to which the vehicle agent belongs  
+   * **dynamicBlock:**        dynamic block which should be checked
       
    **Return value:** 
    * bool  
@@ -631,7 +631,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      Method to calculate the new position of the vehicle within the map. Belongs to actual velocity  
       
    **Parameters:**
-    * **vehicle:**             actual vehicle to which the vehicle agent belongs  
+   * **vehicle:**             actual vehicle to which the vehicle agent belongs  
       
    **Return value:** 
    * void  
@@ -641,7 +641,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to calculate the new velocity of the vehicle within the map. Belongs to actual acceleration or deceleration  
        
    **Parameters:**
-    *** none**
+   * none
      
    **Return value:** 
    * void  
@@ -652,9 +652,9 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     should be accelerate or decelerate.  
         
    **Parameters:**
-    * **accelerate:**            flag to signal if vehicle should accelerate   
-    * **decelerate:**            flag to signal if vehicle should decelerate 
-    * **fieldsToBreak:**         distance in blocks in which the vehicle should stand. Not used at the moment  
+   * **accelerate:**            flag to signal if vehicle should accelerate  
+   * **decelerate:**            flag to signal if vehicle should decelerate
+   * **fieldsToBreak:**         distance in blocks in which the vehicle should stand. Not used at the moment
       
    **Return value:** 
    * void  

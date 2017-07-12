@@ -557,9 +557,9 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Method contains the loading of the streetmap and the dynamicObject List    
   
-   **Parameters:**
-    * **vehicle:**              actual vehicle to which the vehicle agent belongs  
-    
+   **Parameters:**  
+   * **vehicle:**              actual vehicle to which the vehicle agent belongs  
+     
    **Return value:** 
    * void  
 
@@ -596,7 +596,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Method to calculate if a given vehicle can react within the given distance  
      
-   **Parameters:**
+   **Parameters:**  
     * **distance:**             distance between an object and the given vehicle   
     * **vehicle:**              actual vehicle to which the vehicle agent belongs 
   
@@ -607,12 +607,12 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:**  
      Method to calculate if a given vehicle can react on another vehicle with the given distance 
      
-   **Parameters:**
+   **Parameters:**  
     * **distance:**             distance between an object and the given vehicle   
     * **ownVehicle:**           actual vehicle to which the vehicle agent belongs  
     * **otherVehicle:**         the other vehicle  
       
-   **Return value:** 
+   **Return value:**  
    * bool  
 
 ### 5.1.6   private bool isDynamicBlockAhead(Vehicle vehicle, DynamicBlock dynamicBlock)  

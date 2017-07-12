@@ -72,7 +72,7 @@ Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:
 Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponenten.
 ## 5.1 Whitebox Gesamtsystem  
   
-![architektur](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/ArchitekturV2.PNG) 
+![architektur V1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/architekturV1.PNG)
                                              
                                        Abb.4: Architektur V.1 der Verkehrssimulation  
 

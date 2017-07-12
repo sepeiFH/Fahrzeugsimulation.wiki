@@ -137,7 +137,7 @@ Das folgende Sequenzdiagramm zeigt den Ablauf zwischen den vier genannten Module
 der aktuelle Lichstatus einer Ampelgruppe pro Kreuzung oder die verschiedenen Fahrzeugarten, die auf die Ampelzustände, Kreuzungsart und andere Fahrzeuge achten. Anschließend fragt die Simulation die geforderten Details der GUI über die jeweilige Komponente ab, die diese Informationen zur Verfügung stellen. Im letzten Schritt gibt die Simulation die aktualisierten Details nach einer anschließenden Überprüfung der IDs (von Fahrzeugen, Ampelgruppen und Straßen/Kreuzungen) im XML-File an die GUI wieder zurück, die die Objekte auf der Straßenkarte zeichnet.  
 ![sequenzdiagramm1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sqeuencediagram_all_components.PNG)  
                
-                                          Abb.3: Ablauf zwischen den Modulen
+                                          Abb.5: Ablauf zwischen den Modulen
        
 # 8. Risiken  
   

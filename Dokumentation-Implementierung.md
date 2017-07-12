@@ -616,7 +616,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * bool  
 
 ### 5.1.6   private bool isDynamicBlockAhead(Vehicle vehicle, DynamicBlock dynamicBlock)  
-    **Description:**  
+  **Description:**
      Method to check if a dynamic block is in front of the vehicle  
       
    **Parameters:**

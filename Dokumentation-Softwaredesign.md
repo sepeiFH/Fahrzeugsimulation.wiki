@@ -36,7 +36,7 @@ Das folgende Klassendiagramm zeigt die Klassen des Fahrzeugkomponente, wobei die
 ## 3.2 Ampelsteuerung (TrafficLight)  
 Diese Komponente soll laut Aufgabenstellung über einen eigenen Prozess geregelt werden und zusätzlich parametrisierbar sein. Dabei wird die Steuerung der einzelnen Ampeln pro Kreuzung (TrafficLightGroups) hier übernommen und die notwendigen Parameter anschließend an die Simulation weitergegeben. Weitere Details sind in der Dokumentation Implementierung im Kapitel Ampelsteuerung zu finden.
 
-![Ampelsteuerung](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)
+![TrafficLight](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/TrafficLight.png)  
 
 ## 3.3 Verkehrssimulation  
 Die Verkehrssimulation ist, wie in der Architekturdokumentation beschrieben, ein eigener Prozess (Executable) und kommuniziert mit den Komponenten Ampelsteuerung, Fahrzeug und GUI über definierte Schnittstellen (siehe Dokumentation Implementierung Kapitel Simulation), um sich die notwendigen Informationen zu holen.

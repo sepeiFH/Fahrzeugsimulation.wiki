@@ -31,7 +31,8 @@ Die folgenden Unterkapitel beschreiben das Umfeld dieser Simulation. Hier wird d
 
 ## 3.1 Fachlicher Kontext  
 
-![fachlicher kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/fachlicher_kontext.PNG)
+![fachlicher kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/fachlicher_kontext.PNG)  
+
                                                Abb.1: Kontextabgrenzung  
 
 **Benutzer**  
@@ -97,7 +98,7 @@ Wie in Ebene 1 in Abbildung 2 ersichtlich, stellen die gezeigten Komponenten, au
 * Regelt die Lichtsteueranlage, sodass alle Ampeln synchron laufen  
 * Übernimmt zudem die Verteilung der passiven/statischen Verkehrszeichen auf die Kreuzungen
 
-Folgende Module laufen in einen Prozess:  
+Folgende Module laufen in einem Prozess:  
 **3) Fahrzeug** 
 * Fahrzeuge sind parametrisierbar 
 	    - Fahrzeugverhalten: variabel, zufällig, individuell  

@@ -185,14 +185,23 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 ### 3.2.1 public class ConfigVehicle  
    **Description:** 
      Class for loading the vehicle - configuration into an setting object defined in App.config  
+  
+   **Parameters:**
+    * none  
 
 ### 3.2.2 public class SimulationConfig  
    **Description:**
      Class for loading the general configuration into an setting object defined in App.config  
-  
+    
+   **Parameters:**
+    * none  
+
 ### 3.2.3 class CrossingConfig  
    **Description:**  
      Class for loading the traffic control configuration into an setting object defined in App.config  
+     
+   **Parameters:**
+    * none  
 
 ## 3.3 Utilities: Klasse StopWatchWithOffset  
 ### 3.3.1 public class StopWatchWithOffset
@@ -224,7 +233,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      Field which contains the elapsed timespan.  
   
    **Parameters:**
-   * none
+   * **value:** setter  
   
    **Return value:** 
    * Timespan: getter  
@@ -253,7 +262,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 ## 3.5 Base: Klasse DynamicBlock  
 ### 3.5.1 public abstract class DynamicBlock : Block  
    **Description:**  
-     Basic Class for most of the dynamic blocks, it defines the minimal Fields which every dynamic block needs  
+     Basic class for most of the dynamic blocks, it defines the minimal Fields which every dynamic block needs  
   
 ## 3.6 Base: Klasse RoadSign
 ### 3.6.1 public class RoadSign : BlockObject  
@@ -280,7 +289,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
   
 ### 3.6.4 private void changeState()  
    **Description:**  
-     MEthod to change the traffic lights state while the traffic control is not available and simulation is in emergency 
+     Method to change the traffic lights state while the traffic control is not available and simulation is in emergency 
      traffic-control-mode.  
 
    **Parameters:**
@@ -310,7 +319,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
   
 ### 3.7.3 public enum CrossingDirection  
    **Description:**  
-     Enum for the possible Directions in which a crossing element leads  
+     Enum for the possible directions in which a crossing element leads  
   
    **Parameters:**
    * **Left:**     left diretion
@@ -335,20 +344,28 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 
    **Return value:** 
    * int  
+   
+### 3.8.2  public override void update()  
+   **Description:**  
+     Method to run the update/atc method.  
+  
+   **Parameters:**
+   * none  
+  
+   **Return value:** 
+   * void    
 
-## 3.9 WCFInterface: Klasse SimulatorService  
-
-## 3.10 Simulator  
-### 3.10.1 private class Coordiantes
+## 3.9 Simulator  
+### 3.9.1 private class Coordiantes
    **Description:**  
      helper class for the simulation logic to handle X and Y coordinates and rotation in one class  
   
-### 3.10.2 private class Coordiantes
+### 3.9.2 private class Coordiantes
    **Description:**  
      Init Method for the Simulator, in here, there are the initial instantiations of some fields and first creation  
      of the map  
   
-### 3.10.3 private static void VehicleReceiver_ReceiveEventHandler(object sender, VehicleEventArgs e)  
+### 3.9.3 private static void VehicleReceiver_ReceiveEventHandler(object sender, VehicleEventArgs e)  
    **Description:**  
      Event handler for the external vehicle receiving.  
   
@@ -359,7 +376,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * void  
 
-### 3.10.4 public void initSpawningList()  
+### 3.9.4 public void initSpawningList()  
    **Description:**  
      Method to initialize the list of spawning points by checking the streetblocks which leads into the map and are on the 
      border of the map.
@@ -370,10 +387,10 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * void  
   
-### 3.10.5 private void initStreetMap()  
+### 3.9.5 private void initStreetMap()  
    **Description:**  
-     Method to initialize the list of spawning points by checking the streetblocks which leads into the map and are on the 
-     border of the map.
+     Method to initialize the street map. Filters out all non street Block and creates a map off streetblocks and crossing 
+     blocks. Also add crossing direction to the crossing fields.
   
    **Parameters:**
    * none 
@@ -381,7 +398,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * void  
 
-### 3.10.6 private void TickLogic()  
+### 3.9.6 private void TickLogic()  
    **Description:**  
      Method contains the main loop of the simulation in which the simulation logic includig the call of the block updates 
      run.  
@@ -392,7 +409,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * void    
 
-### 3.10.7 private void spawnVehicle(List<int> spawningList) 
+### 3.9.7 private void spawnVehicle(List<int> spawningList) 
    **Description:**  
      Method to choose a vehicle out of the vehicles to spawn and remove the spawned vehicle from the spawning list.  
 
@@ -402,10 +419,9 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * void  
 
-### 3.10.8  private void setVehicle(int tempGID)  
+### 3.9.8  private void setVehicle(int tempGID)  
    **Description:**  
-     Method to initialize the list of spawning points by checking the streetblocks which leads into the map and are on the 
-     border of the map.
+     Method to create a new vehicle at a random spawning point and add the vehicle to the dynamicObject List.
   
    **Parameters:**
    * **tempGID:**  GID of the vehicle to spawn  
@@ -413,7 +429,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * void  
 
-### 3.10.9  public List<List<StreetBlock>> getMapInfo(double vehicleX, double vehicleY, double rotation, Dictionary<VehicleMovementAgent.side, int> directionDistances, ref int actPosInMapListX, ref int actPosInMapListY, ref int actoffsetX, ref int actoffsetY)  
+### 3.9.9  public List<List<StreetBlock>> getMapInfo(double vehicleX, double vehicleY, double rotation, Dictionary<VehicleMovementAgent.side, int> directionDistances, ref int actPosInMapListX, ref int actPosInMapListY, ref int actoffsetX, ref int actoffsetY)  
   
    **Description:**  
      Method to create the map in the sight of the vehicle in the vehicle-given view-range  
@@ -421,16 +437,17 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Parameters:**
    * **vehicleX:**              actual X coordinates of the vehicle 
    * **vehicleY:**              actual Y coordinates of the vehicle   
-   * **directionDistances:**    actual rotation of the vehicle 
-   * **actPosInMapListX:**      GID of the vehicle to spawn 
-   * **actPosInMapListY:**      GID of the vehicle to spawn 
-   * **actoffsetX:**            GID of the vehicle to spawn 
-   * **actoffsetY:**            GID of the vehicle to spawn 
+   * **rotation:**              actual rotation of the vehicle  
+   * **directionDistances:**    Dictionary which contains the distances for the viewing range  
+   * **actPosInMapListX:**      Reference to the actual x position in the generated map 
+   * **actPosInMapListY:**      Reference to the actual y position in the generated map 
+   * **actoffsetX:**            Reference to the difference between the x coordinates and the x block Position*32 
+   * **actoffsetY:**            Reference to the difference between the y coordinates and the y block Position*3 
  
    **Return value:** 
    * List:                      List<StreetBlock>  
 
-### 3.10.10   private StreetBlock addStreetBlock(int GID, int posX, int posY)  
+### 3.9.10   private StreetBlock addStreetBlock(int GID, int posX, int posY)  
    **Description:**  
      Method to add a street or crossing block of the given GID (param 1) to the given position (param 2 and 3)
   
@@ -442,20 +459,19 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Return value:** 
    * StreetBlock  
 
-### 3.10.11  public List<List<DynamicBlock>> getDynamicInfo(double vehicleX, double vehicleY, double rotation, Dictionary<VehicleMovementAgent.side, int> directionDistances)  
-  
+### 3.9.11 public SortedDictionary<double, List<DynamicBlock>> allDynamicObjectsInRange(double vehicleX, double vehicleY, double rotation, Dictionary<VehicleMovementAgent.side, int> directionDistances)  
+    
    **Description:**  
      Method to get the dynamic blocks  
  
    **Parameters:**
    * **vehicleX:**              actual X coordinates of the vehicle  
    * **vehicleY:**              actual Y coordinates of the vehicle  
-   * **rotation:**              Gactual rotation of the vehicle  
+   * **rotation:**              actual rotation of the vehicle  
    * **directionDistances:**    Dictionary which contains the distances for the viewing range 
 
    **Return value:** 
-   * StreetBlock  
-
+   * SortedDictionary:          double, List<DynamicBlock  
 
 # 4.Komponente GUI  
 ## 4.1 Helper- Klasse Utils  
@@ -536,6 +552,145 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
 
 
 # 5.Komponente Fahrzeug
+## 5.1 VehicleAgents: Klasse VehicleMovementAgent  
+### 5.1.1  internal virtual void act(Vehicle vehicle)  
+   **Description:**  
+     Method contains the loading of the streetmap and the dynamicObject List    
+  
+   **Parameters:**
+    * **vehicle:**              actual vehicle to which the vehicle agent belongs  
+    
+   **Return value:** 
+   * void  
+
+### 5.1.2  public virtual void moveVehicle(Vehicle vehicle, List<List<StreetBlock>> vehiclesStreetMap, List<DynamicBlock> dynamicList, int actPosInMapListX, int actPosInMapListY, int actOffsetX, int actOffsetY)  
+   **Description:**  
+     Method contains the loading of the streetmap and the dynamicObject List  
+      
+   **Parameters:**
+    * **vehicle:**               actual vehicle to which the vehicle agent belongs  
+    * **vehiclesStreetMap:**     map part around the vehicle in the view of the vehicle
+    * **dynamicList:**           List of all dynamic objects
+    * **actPosInMapListX:**      x block position of the vehicle 
+    * **actPosInMapListY:**      y block position of the vehicle 
+    * **dynamicList:**           value which contains the difference between x-value of vehicle and x-value of the actual 
+                                 block  
+    * **dynamicList:**           value which contains the difference between y-value of vehicle and y-value of the actual 
+                                 block   
+
+    **Return value:** 
+    * void  
+      
+### 5.1.3  private double calcDistanceForSameDir(Vehicle vehicle, DynamicBlock block)  
+   **Description:**  
+     Method to calculate the distance between the actual vehicle and a given dynamic block  
+  
+   **Parameters:**
+    * **vehicle:**              actual vehicle to which the vehicle agent belongs  
+    * **block:**                the dynamic object for which d´the distance should be calculated  
+  
+   **Return value:** 
+   * double  
+  
+### 5.1.4  private bool isBlockInReactionSpan(double distance, Vehicle vehicle)  
+   **Description:**  
+     Method to calculate if a given vehicle can react within the given distance  
+     
+   **Parameters:**
+    * **distance:**             distance between an object and the given vehicle   
+    * **vehicle:**              actual vehicle to which the vehicle agent belongs 
+  
+   **Return value:** 
+   * bool  
+
+### 5.1.5   private bool isBlockInReactionSpan(double distance, Vehicle ownVehicle, Vehicle otherVehicle)  
+   **Description:**  
+     Method to calculate if a given vehicle can react on another vehicle with the given distance 
+     
+   **Parameters:**
+    * **distance:**             distance between an object and the given vehicle   
+    * **ownVehicle:**           actual vehicle to which the vehicle agent belongs  
+    * **otherVehicle:**         the other vehicle  
+      
+   **Return value:** 
+   * bool  
+
+### 5.1.6   private bool isDynamicBlockAhead(Vehicle vehicle, DynamicBlock dynamicBlock)  
+    **Description:**  
+     Method to check if a dynamic block is in front of the vehicle  
+      
+   **Parameters:**
+    * **vehicle:**             actual vehicle to which the vehicle agent belongs  
+    * **dynamicBlock:**        dynamic block which should be checked
+      
+   **Return value:** 
+   * bool  
+  
+### 5.1.7    private void calcnewPosition(Vehicle vehicle)  
+   **Description:**  
+     Method to calculate the new position of the vehicle within the map. Belongs to actual velocity  
+      
+   **Parameters:**
+    * **vehicle:**             actual vehicle to which the vehicle agent belongs  
+      
+   **Return value:** 
+   * void  
+  
+### 5.1.8      private void calcNewVelocity()  
+   **Description:**  
+    Method to calculate the new velocity of the vehicle within the map. Belongs to actual acceleration or deceleration  
+       
+   **Parameters:**
+    * none  
+     
+   **Return value:** 
+   * void  
+  
+### 5.1.9      private void calcNewAccerleration(bool accelerate, bool decelerate, Double fieldsToBreak)
+   **Description:**  
+    Method to calculate the new acceleration of the vehicle within the map. The new acceleration depends on if the vehicle 
+    should be accelerate or decelerate.  
+        
+   **Parameters:**
+    * **accelerate:**            flag to signal if vehicle should accelerate   
+    * **decelerate:**            flag to signal if vehicle should decelerate 
+    * **fieldsToBreak:**         distance in blocks in which the vehicle should stand. Not used at the moment  
+      
+   **Return value:** 
+   * void  
+    
+### 5.1.10       protected virtual void initFieldDirection()  
+   **Description:**  
+    Method to initialize the distances around the vehicle in which the driver should see street blocks.  
+         
+   **Parameters:**
+    * none  
+                 
+   **Return value:** 
+   * void 
+
+### 5.1.11       public virtual List<DynamicBlock> loadDynamicBlockList(Vehicle vehicle)  
+   **Description:**  
+    Method to load the list of dynamic objects.  
+          
+   **Parameters:**
+    * none  
+                 
+   **Return value:** 
+   * List:             DynamicBlock  
+  
+ ### 5.1.12       public virtual List<List<StreetBlock>> loadStreetMap(double X, double Y, double rotation, ref int actPosX, ref int actPosY, ref int actOffSetX, ref int actOffsetY)  
+   **Description:**  
+    Method to load the street map.  
+          
+   **Parameters:**
+    * none  
+                 
+   **Return value:** 
+   * List:             StreetBlock  
+
+
+
 
  
 

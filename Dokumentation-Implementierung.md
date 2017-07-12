@@ -589,15 +589,15 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * **vehicle:**               actual vehicle to which the vehicle agent belongs 
    * **block:**                the dynamic object for which d´the distance should be calculated  
   
-   **Return value:** 
-    * double
+   **Return value:**  
+     * double  
 
 ### 5.1.4  private bool isBlockInReactionSpan(double distance, Vehicle vehicle)  
    **Description:**  
      Method to calculate if a given vehicle can react within the given distance  
      
    **Parameters:**  
-    * **distance:**             distance between an object and the given vehicle   
+    * **distance:**             distance between an object and the given vehicle
     * **vehicle:**              actual vehicle to which the vehicle agent belongs 
   
    **Return value:**  

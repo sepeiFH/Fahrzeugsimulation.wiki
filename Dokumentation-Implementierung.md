@@ -664,7 +664,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to initialize the distances around the vehicle in which the driver should see street blocks.  
          
    **Parameters:**
-   * **none**
+   * none
                    
    **Return value:** 
    * void 
@@ -674,7 +674,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to load the list of dynamic objects.  
           
    **Parameters:**
-    * **none**
+   * none
                   
    **Return value:** 
    * List:             DynamicBlock  
@@ -682,9 +682,9 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
  ### 5.1.12       public virtual List<List<StreetBlock>> loadStreetMap(double X, double Y, double rotation, ref int actPosX, ref int actPosY, ref int actOffSetX, ref int actOffsetY)  
    **Description:**  
     Method to load the street map.  
-          
-   **Parameters:**
-    * **none**
+  
+  **Parameters:**
+   * none          
                   
    **Return value:** 
    * List:             StreetBlock  

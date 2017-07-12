@@ -568,8 +568,8 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      Method contains the loading of the streetmap and the dynamicObject List  
       
    **Parameters:**  
-   * **vehicle:**              actual vehicle to which the vehicle agent belongs    
-   * **vehiclesStreetMap:**       map part around the vehicle in the view of the vehicle 
+   * **vehicle:**               actual vehicle to which the vehicle agent belongs    
+   * **vehiclesStreetMap:**     map part around the vehicle in the view of the vehicle 
    * **dynamicList:**           List of all dynamic objects  
    * **actPosInMapListX:**      x block position of the vehicle  
    * **actPosInMapListY:**      y block position of the vehicle  
@@ -578,20 +578,20 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * **dynamicList:**           value which contains the difference between y-value of vehicle and y-value of the actual 
                                  block   
 
-   **Return value:**  
-    * void  
+   **Return value:** 
+   * void
       
 ### 5.1.3  private double calcDistanceForSameDir(Vehicle vehicle, DynamicBlock block)  
    **Description:**  
      Method to calculate the distance between the actual vehicle and a given dynamic block  
   
-   **Parameters:**
+   **Parameters:**  
     * **vehicle:**              actual vehicle to which the vehicle agent belongs  
     * **block:**                the dynamic object for which d´the distance should be calculated  
   
-   **Return value:** 
-   * double  
-  
+   **Return value:**  
+    * double  
+
 ### 5.1.4  private bool isBlockInReactionSpan(double distance, Vehicle vehicle)  
    **Description:**  
      Method to calculate if a given vehicle can react within the given distance  

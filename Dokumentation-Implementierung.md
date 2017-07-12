@@ -589,8 +589,8 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * **vehicle:**               actual vehicle to which the vehicle agent belongs 
    * **block:**                the dynamic object for which d´the distance should be calculated  
   
-   **Return value:**  
-     * double  
+   **Return value:** 
+   * double   
 
 ### 5.1.4  private bool isBlockInReactionSpan(double distance, Vehicle vehicle)  
    **Description:**  
@@ -641,7 +641,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to calculate the new velocity of the vehicle within the map. Belongs to actual acceleration or deceleration  
        
    **Parameters:**
-    * none  
+    * none 
      
    **Return value:** 
    * void  
@@ -674,7 +674,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to load the list of dynamic objects.  
           
    **Parameters:**
-    * none  
+    * none 
                  
    **Return value:** 
    * List:             DynamicBlock  
@@ -684,7 +684,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
     Method to load the street map.  
           
    **Parameters:**
-    * none  
+    * none 
                  
    **Return value:** 
    * List:             StreetBlock  

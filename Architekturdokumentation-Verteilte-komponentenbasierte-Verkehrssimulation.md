@@ -58,7 +58,8 @@ Amazon Simple Queue Service (SQS) ist ein vollständig verwalteter Nachrichtenwa
 Die XML-File dient zur Kommunikation zwischen der GUI und der Verkehrssimuation. Grundsätzlich befinden sich im File die IDs diverser Straßenstücke, Kreuzungen, Ampeln und Fahrzeuge. Die Erstellung der Straßenkarte sowie die Definition der einzelnen IDs erfolgt mit Hilfe des Tools Tiled, das die ganze Karte in einem .tmx bzw. XML-File sichern lässt. Anschließen können mit MonoGame die IDs im XML-File in Visual Studio verwendet werden, um in der Simulation das Verhalten der Fahrzeuge und Ampeln regeln zu können.  
 Folgende Abbildung zeigt die Oberfläche von Tiled:  
 
-![straßenkarte](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/tiled.PNG)
+![straßenkarte](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/tiled.PNG)  
+
                                 Abb.3: Screenshot der Benutzeroberfläche von Tiled  
 
 # 4. Lösungsstrategie  

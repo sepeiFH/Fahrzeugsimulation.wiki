@@ -186,22 +186,22 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    **Description:** 
      Class for loading the vehicle - configuration into an setting object defined in App.config  
   
-   **Parameters:**
-    * none  
+   **Parameters:**  
+   * none  
 
 ### 3.2.2 public class SimulationConfig  
    **Description:**
      Class for loading the general configuration into an setting object defined in App.config  
     
-   **Parameters:**
-    * none  
+   **Parameters:**  
+   * none  
 
 ### 3.2.3 class CrossingConfig  
    **Description:**  
      Class for loading the traffic control configuration into an setting object defined in App.config  
      
-   **Parameters:**
-    * none  
+   **Parameters:**  
+   * none  
 
 ## 3.3 Utilities: Klasse StopWatchWithOffset  
 ### 3.3.1 public class StopWatchWithOffset

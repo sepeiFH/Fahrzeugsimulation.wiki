@@ -1,11 +1,4 @@
-  
-  ![deckblatt](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/deckblatt1.PNG)  
-
-![deckblatt2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Deckblatt2.PNG)
-  
-  
-                    
-  
+            
 # 1.  Einführung
 Dieses Dokument dient zur Beschreibung des Softwaredesigns im Rahmen des Projekts Verkehrssimulation. Inhalte dieses Dokuments sind detailliertere Erklärungen zur Dokumentation der Softwarearchitektur dieses Projektes (siehe Dokumentation Architekturdokumentation Verteilte komponentenbasierte Verkehrssimulation Kapitel 5.1). Darunter wird die Kommunikation zwischen den jeweiligen Komponenten beschrieben und zur Visualisierung der Relationen zwischen den Klassen dazugehörige Klassendiagramme der einzelnen Module dargestellt.  
 
@@ -63,8 +56,8 @@ Folgende Beziehungen sind zwischen den Klassen gegeben:
 ### 3.4.1 Game1
 Die Klasse Game1 implementiert alle notwendigen Funktionen, die für die Darstellung des Straßennetzes, diverser Ampeln und der Verkehrsteilnehmer notwendig ist. Dabei vom Interface IDisposable angebotene Methode wichtig. 
 
-![GUI](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.PNG)  
-  
+![Game Klasse](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Game.png)  
+   
 ### 3.4.2 Helper
 Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Elemente implementieren. Weitere Details sind wieder in der Dokumentation Implementierung zu finden.  
 

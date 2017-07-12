@@ -49,8 +49,7 @@ Diese Komponente besteht aus folgenden Klassen, deren Funktionen, Parameter und 
 
 ### 3.3.2 Utilities  
 In den folgenden Klassen sind diverse Konfigurationen enthalten, die für die Simulation notwendig sind. Hier sind z.B. der Takt (Star/Stop-Funktion), Abstandsfunktionen und Parameter für die Fahrzeuge definiert.  
-
-![Utilities](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.PNG)  
+![Utilites](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/Simulation_Utilities.png)  
 
 ### 3.3.3 WCFInterfaces  
 Diese Komponente mit der Klasse Simulator Service steht in Beziehung zu allen Klassen, die in den vorherigen Kapiteln 3.3.1 und 3.3.2 beschrieben wurden, und ist für die gesamte Simulationslogik zuständig.  

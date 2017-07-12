@@ -44,7 +44,8 @@ Diese ist ein Fremdsystem, das ein Ein-und Ausfahren der Fahrzeuge in einer ande
 Die restlichen Blöcke in Abbildung 1 werden in Kapitel 5 (Bausteinsicht) näher beschrieben. Grundsätzlich kommuniziert die Simulation mit den dargestellten Blöcken.
   
 ## 3.2 Technischer Kontext  
-![technischer kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/technicher%20Kontext.PNG)
+![technischer kontext](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/technicher%20Kontext.PNG)  
+
                           Abb.2: Technischer Kontext: Darstellung der verwendeten Frameworks und Schnittstellen  
 
 **MonoGame**  
@@ -58,7 +59,7 @@ Die XML-File dient zur Kommunikation zwischen der GUI und der Verkehrssimuation.
 Folgende Abbildung zeigt die Oberfläche von Tiled:  
 
 ![straßenkarte](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/tiled.PNG)
-                                    Abb.3: Screenshot der Benutzeroberfläche von Tiled  
+                                Abb.3: Screenshot der Benutzeroberfläche von Tiled  
 
 # 4. Lösungsstrategie  
 Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:  
@@ -71,9 +72,9 @@ Zur Lösungsstrategie wurden folgende Details beachtet bzw. entschieden:
 Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponenten.
 ## 5.1 Whitebox Gesamtsystem  
   
-![architekturV1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/architekturV1.PNG)  
+![architektur](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/ArchitekturV2.PNG) 
                                              
-                                         Abb.4: Architektur V.1 der Verkehrssimulation  
+                                       Abb.4: Architektur V.1 der Verkehrssimulation  
 
 Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/.exe dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
   

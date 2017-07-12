@@ -586,11 +586,11 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
      Method to calculate the distance between the actual vehicle and a given dynamic block  
   
    **Parameters:**  
-    * **vehicle:**              actual vehicle to which the vehicle agent belongs  
-    * **block:**                the dynamic object for which d´the distance should be calculated  
+   * **vehicle:**               actual vehicle to which the vehicle agent belongs 
+   * **block:**                the dynamic object for which d´the distance should be calculated  
   
-   **Return value:**  
-    * double  
+   **Return value:** 
+    * double
 
 ### 5.1.4  private bool isBlockInReactionSpan(double distance, Vehicle vehicle)  
    **Description:**  

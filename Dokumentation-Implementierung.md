@@ -564,15 +564,15 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
    * void  
 
 ### 5.1.2  public virtual void moveVehicle(Vehicle vehicle, List<List<StreetBlock>> vehiclesStreetMap, List<DynamicBlock> dynamicList, int actPosInMapListX, int actPosInMapListY, int actOffsetX, int actOffsetY)  
-    **Description:**  
+   **Description:**  
      Method contains the loading of the streetmap and the dynamicObject List  
       
-   **Parameters:**
-    * **vehicle:**               actual vehicle to which the vehicle agent belongs  
-    * **vehiclesStreetMap:**     map part around the vehicle in the view of the vehicle
-    * **dynamicList:**           List of all dynamic objects
-    * **actPosInMapListX:**      x block position of the vehicle 
-    * **actPosInMapListY:**      y block position of the vehicle 
+   **Parameters:**  
+    * ** vehicle:**              actual vehicle to which the vehicle agent belongs  
+    * **vehiclesStreetMap:**     map part around the vehicle in the view of the vehicle  
+    * **dynamicList:**           List of all dynamic objects  
+    * **actPosInMapListX:**      x block position of the vehicle  
+    * **actPosInMapListY:**      y block position of the vehicle  
     * **dynamicList:**           value which contains the difference between x-value of vehicle and x-value of the actual 
                                  block  
     * **dynamicList:**           value which contains the difference between y-value of vehicle and y-value of the actual 

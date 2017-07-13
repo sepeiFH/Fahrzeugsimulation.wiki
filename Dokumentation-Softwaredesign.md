@@ -69,7 +69,7 @@ Im ersten Schritt muss das Visual-Studio Projekt RunSimulation.sln als Administr
   
 ![Projekt](https://github.com/sepeiFH/Fahrzeugsimulation/blob/branchForReworkVehicleMovement/simulation_ausfuehren3.PNG)  
   
-                               Abb.1: Projekt RunSimulation.sln im lokalen Projektordner als Administrator starten  
+                            Abb.1: Projekt RunSimulation.sln im lokalen Projektordner als Administrator starten  
 
 Im nächsten Schritt kann das Projekt mit dem Start-Button gestartet werden. Davor sollte die Projektmappe zur Sicherheit noch einmal erstellt werden.  
   
@@ -81,11 +81,11 @@ Anschließend erscheinen drei neue exe-Fenster, in dem die Bestätigung des erfo
   
 ![prozesse](https://github.com/sepeiFH/Fahrzeugsimulation/blob/branchForReworkVehicleMovement/Simulation_ausfuehren.PNG)  
   
-                                               Abb3.: Erfolgreiche Ausführung  
+                                           Abb3.: Erfolgreiche Ausführung  
 
 Anschließend öffnet sich die Simulationskarte und die Simulation startet:  
   
 ![Simulationskarte](https://github.com/sepeiFH/Fahrzeugsimulation/blob/branchForReworkVehicleMovement/Simulation_Karte.PNG)  
   
-                                                       Abb.4: Simulationskarte  
+                                                Abb.4: Simulationskarte  
 

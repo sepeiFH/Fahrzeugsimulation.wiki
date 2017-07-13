@@ -135,11 +135,10 @@ In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu se
 Um einen besseren Überblick über die internen Abläufe zwischen den einzelnen Komponenten aus Ebene 1 zu bekommen, dienen folgende Unterkapitel.  
   
 ## 7.1 Kommunikation zwischen internen Komponenten
-Das folgende Sequenzdiagramm zeigt den Ablauf zwischen den vier genannten Modulen aus Ebene 1. Die GUI steht im engen Informationsaustausch mit der Simulation, d.h. die GUI fordert von der Simulation die nötigen Parameter bzw. Objekte an, um diese in einem bestimmten Takt auf der Straßenkarte aktualisieren und darstellen zu können. Parameter oder Objekte sind 
-der aktuelle Lichstatus einer Ampelgruppe pro Kreuzung oder die verschiedenen Fahrzeugarten, die auf die Ampelzustände, Kreuzungsart und andere Fahrzeuge achten. Anschließend fragt die Simulation die geforderten Details der GUI über die jeweilige Komponente ab, die diese Informationen zur Verfügung stellen. Im letzten Schritt gibt die Simulation die aktualisierten Details nach einer anschließenden Überprüfung der IDs (von Fahrzeugen, Ampelgruppen und Straßen/Kreuzungen) im XML-File an die GUI wieder zurück, die die Objekte auf der Straßenkarte zeichnet.  
+Das folgende Sequenzdiagramm zeigt den prinzipiellen Ablauf zwischen den vier genannten Modulen aus Ebene 1. Die GUI steht im engen Informationsaustausch mit der Simulation, d.h. die GUI fordert von der Simulation die nötigen Parameter bzw. Objekte an, um diese in einem bestimmten Takt auf der Straßenkarte aktualisieren und darstellen zu können. Parameter oder Objekte sind der aktuelle Lichstatus einer Ampelgruppe pro Kreuzung oder die verschiedenen Fahrzeugarten, die auf die Ampelzustände, Kreuzungsart und andere Fahrzeuge achten/dementsprechend reagieren. Anschließend fragt die Simulation die geforderten Details der GUI über die jeweilige Komponente ab, die diese Informationen zur Verfügung stellen. Im letzten Schritt gibt die Simulation die aktualisierten Details nach einer anschließenden Überprüfung der IDs (von Fahrzeugen, Ampelgruppen und Straßen/Kreuzungen) im XML-File an die GUI wieder zurück, die die Objekte auf der Straßenkarte zeichnet.  
 ![sequenzdiagramm1](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/sqeuencediagram_all_components.PNG)  
                
-                                          Abb.5: Ablauf zwischen den Modulen
+                                          Abb.6: Ablauf zwischen den Modulen
        
 # 8. Entwurfsentscheidungen  
 Siehe Abschnitt 4. Lösungsstrategie oben.

@@ -77,16 +77,17 @@ Dieses Kapitel gibt einen Überblick der Softwarearchitektur und deren Komponent
                                              
                                        Abb.4: Architektur V.1 der Verkehrssimulation  
 
-Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/.exe dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe unten) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für Verkehrsregelung (Ampelsteuerung) und das GUI Modul und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
+Die gezeigte Abbildung stellt die drei linierten Bereiche (GUI, Simulation und Ampelsteuerung) als jeweils eigene Prozesse/.exe dar. Den Kern bildet dabei der mittlere Prozess, in dem die beiden Module Fahrzeug und Simulation enthalten sind. Das Modul Fahrzeug enthält alle notwendigen Komponenten und Klassen, die notwendig sind, um alle Funktionalitäten (siehe Abschnitt 5.1.1) bereitzustellen. Es bedient die vom Modul Simulation angebotene Schnittstelle. Das Modul Simulation bietet zwei weitere Schnittstellen für die Verkehrsregelung (Ampelsteuerung) und das GUI Modul an und hat zusätzlich noch eine Verbindung zum Konfigurationsspeicher in Form eines XML Files.  
   
-Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detaillierter ausgearbeitet ist. In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (SQS-Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen in die eigene Straßenkarte bzw. in eine andere Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur dieses Projekts (siehe Architekturversion 1) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt.
+### 5.1.1 Whitebox Gesamtsystem V.2
+Folgende Abbildung zeigt die erweiterte Architektur (Version 2), die hier detaillierter ausgearbeitet ist. In der Ebene Kontextabgrenzung ist der erweiterte Block der Nachbarsimulation (SQS-Schnittstelle) zu sehen, die ein Ein-und Ausfahren von Fahrzeugen anderer Simulationen (andere Laborgruppen) in die eigene Straßenkarte bzw. in eine andere Straßenkarte ermöglicht. In Ebene 1 ist die eigene Architektur dieses Projekts (siehe Abbildung 4) und in Ebene 2 die weitere Verfeinerung (Packages) der einzelnen Komponenten dargestellt.
 ![architektur v2](https://github.com/sepeiFH/Fahrzeugsimulation/blob/master/ArchitekturV2.PNG)
                                                   
-                                       Abb.4: Architektur V.2 der Verkehrssimulation  
+                                       Abb.5: Architektur V.2 der Verkehrssimulation  
 
 
 ## 5.2 Ebene 1  
-Wie in Ebene 1 in Abbildung 2 ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, die Architektur dieses Projekts dar. Dabei werden vier Module, mit jeweils folgenden Aufgaben, verwendet:  
+Wie in Ebene 1 in Abbildung 5 ersichtlich, stellen die gezeigten Komponenten, außer der Nachbarsimulation, die ursprüngliche Architektur (Abbildung 4) dieses Projekts dar. Dabei werden vier Module, mit jeweils folgenden Aufgaben, verwendet:  
   
 **1) GUI**    
 * Stellt einen eigenen Prozess dar  
@@ -125,10 +126,10 @@ In diesem XML-File sind diverse Parameter und Daten für die GUI, wie die IDs vo
 **Nachbarsimulation:**  
 Siehe Abschnitt 3.1 Fachlicher Kontext bzw. Dokumentation Vehicle Handover Library für eine detailliertere Beschreibung.
   
-An dieser Stelle sie erwähnt, dass die Implementierungsdetails der erwähnten Module jeweils in den Dokumentationen Software Design und Implementierung zu finden sind.  
+An dieser Stelle sei erwähnt, dass die Implementierungsdetails der oben beschriebenen Module jeweils in den Dokumentationen Software Design und Implementierung zu finden sind.  
 
 ## 5.3 Ebene 2 
-In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu sehen. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben. Die roten Verbindungspfeile kennzeichnen, wie der Informationsfluss zwischen den einzelnen Packages erfolgt (welche Klasse bekommt Parameter etc. von einer anderen Klasse).
+In Ebene 2 sind, wie erwähnt, die einzelnen Packages der einzelnen Module zu sehen. Die dazugehörigen Klassen der einzelnen Packages sind in der Dokumentation Softwaredesign dargestellt und beschrieben. Die blauen Verbindungspfeile kennzeichnen, wie der Informationsfluss zwischen den einzelnen Packages erfolgt (welche Klasse bekommt Parameter etc. von einer anderen Klasse).
   
 # 7. Laufzeitsicht  
 Um einen besseren Überblick über die internen Abläufe zwischen den einzelnen Komponenten aus Ebene 1 zu bekommen, dienen folgende Unterkapitel.  
@@ -140,4 +141,6 @@ der aktuelle Lichstatus einer Ampelgruppe pro Kreuzung oder die verschiedenen Fa
                
                                           Abb.5: Ablauf zwischen den Modulen
        
+# 8. Entwurfsentscheidungen  
+Siehe Abschnitt 4. Lösungsstrategie oben.
   

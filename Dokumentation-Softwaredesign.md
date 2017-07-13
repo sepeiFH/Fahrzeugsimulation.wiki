@@ -65,13 +65,23 @@ Diese Teilkomponente enthält zwei Hilfsklassen, die Funktionen für die GUI-Ele
 
 # 4. Anleitung zum Starten der Simulation  
 Dieser Abschnitt beschreibt, wie die Simulation gestartet werden kann.
-Im ersten Schritt muss das Visual-Studio Projekt RunSimulation.sln als Administrator ausgeführt werden. Dieses enthält alle einzelnen Projekte (Traffic control, Simulation,...).
-
-
-
+Im ersten Schritt muss das Visual-Studio Projekt RunSimulation.sln als Administrator ausgeführt werden (dies wird ohnehin beim Versuch das Projekt ohne Administratorrechte zu starten automatisch von Visual Studio vorgeschlagen). Dieses enthält alle einzelnen Projekte (Traffic control, Simulation,...).  
+![Projekt](https://github.com/sepeiFH/Fahrzeugsimulation/blob/branchForReworkVehicleMovement/simulation_ausfuehren3.PNG)  
+  
+                               Abb.1: Projekt RunSimulation.sln im lokalen Projektordner als Administrator starten  
 
 Im nächsten Schritt kann das Projekt mit dem Start-Button gestartet werden. Davor sollte die Projektmappe zur Sicherheit noch einmal erstellt werden.  
-Anschließend erscheinen drei neue exe-Fenster, in dem die Bestätigung des erfolgreichen Starts der einzelnen Projekte und die Ausgabe der IDs (Simulator.exe) zu sehen sein sollen.  
+![Projekt_ausfuehren](https://github.com/sepeiFH/Fahrzeugsimulation/blob/branchForReworkVehicleMovement/Simulation_ausfuehren2.PNG)  
+  
+               Abb.2: Projekt als Administrator gestartet (siehe Beschreibung in oberster Fensterzeile). Das Projekt mit dem Start-Button ausführen  
 
+Anschließend erscheinen drei neue exe-Fenster, in dem die Bestätigung des erfolgreichen Starts der einzelnen Prozesse und die Ausgabe der Karten-IDs (Simulator.exe) zu sehen sein sollen.  
+![prozesse](https://github.com/sepeiFH/Fahrzeugsimulation/blob/branchForReworkVehicleMovement/Simulation_ausfuehren.PNG)  
+  
+                                               Abb3.: Erfolgreiche Ausführung  
 
-Anschließend öffnet sich die Simulationskarte:  
+Anschließend öffnet sich die Simulationskarte und die Simulation startet:  
+![Simulationskarte](https://github.com/sepeiFH/Fahrzeugsimulation/blob/branchForReworkVehicleMovement/Simulation_Karte.PNG)  
+  
+                                                       Abb.4: Simulationskarte  
+

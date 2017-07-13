@@ -37,7 +37,7 @@ Im Rahmen des Projektes Verkehrssimulation beschreibt diese Dokumentation divers
   
 ### 2.1.4 private void TickLogic(CancellationToken cancelToken)  
    **Description:**  
-     Query the initial data of the simulation interface (map, config(TODO).Starts a Stopwatch for the clock, so that there 
+     Query the initial data of the simulation interface.Starts a Stopwatch for the clock, so that there 
      is the given amount of ticks within a second.Also calls the update method of all traffic light objects and send the 
      updated objects to the simulation.
   
